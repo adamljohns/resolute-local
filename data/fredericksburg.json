@@ -2,8 +2,8 @@
   "city": "Fredericksburg",
   "state": "VA",
   "slug": "fredericksburg",
-  "updated": "2026-12-03T11:12:03Z",
-  "updated_local": "2026-12-03 06:12 EST",
+  "updated": "2026-12-04T02:30:05Z",
+  "updated_local": "2026-12-03 21:30 EST",
   "source": "fredericksburgva.gov/AgendaCenter",
   "agenda_center": "https://www.fredericksburgva.gov/AgendaCenter",
   "council": [
@@ -38,20 +38,17 @@
   ],
   "next_meeting": {
     "title": "City Council Session",
-    "date": "2026-11-10",
-    "time": "5:00pm",
+    "date": "2026-12-08",
+    "time": "4:00pm",
     "location": "715 Princess Anne Street, Council Chambers, Fredericksburg, VA 22401",
-    "agenda_url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Agenda/_11102026-2220?html=true",
+    "agenda_url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Agenda/_12082026-2226?html=true",
     "items": [
-      "Tuesday, November 10, 2026",
-      "City Hall Large Conference Room Second Floor",
-      "UMW Projects Update \u2013 Dr. Paino",
-      "Artificial Intelligence Policy Utilized by the City of Fredericksburg",
-      "Regulation of Massage Therapists and Related Establishments",
-      "Written Public Comments \u2013 Submissions to Council"
+      "Downman House Tour (on site)",
+      "1501 Gateway Boulevard, Driveway Entrance",
+      "City Hall Large Conference Room"
     ],
     "raw_lines": [
-      "Agenda - 11/10/2026",
+      "Agenda - 12/08/2026",
       "City of Fredericksburg, Virginia",
       "Hon. Kerry P. Devine, Mayor",
       "Hon. Charlie L. Frye, Jr., Vice-Mayor, Ward Four",
@@ -64,30 +61,602 @@
       "AGENDA",
       "Council Chambers",
       "715 Princess Anne Street",
-      "Fredericksburg, Virginia, 22401",
+      "Fredericksburg, Virginia \u00a022401",
       "Work Session",
-      "Tuesday, November 10, 2026",
-      "5:00pm",
-      "City Hall Large Conference Room Second Floor",
+      "Tuesday December 8, 2026",
+      "4:00 pm",
+      "Downman House Tour (on site)",
+      "1501 Gateway Boulevard, Driveway Entrance",
+      "5:30 pm",
+      "City Hall Large Conference Room",
+      "Second Floor",
       "1.",
       "Call to Order",
       "2.",
       "Topics",
       "A.",
-      "UMW Projects Update \u2013 Dr. Paino",
+      "Public Safety Update",
       "B.",
-      "Fredericksburg Youth Discussion",
+      "Transportation Discussion",
       "C.",
-      "Artificial Intelligence Policy Utilized by the City of Fredericksburg",
-      "D.",
-      "Regulation of Massage Therapists and Related Establishments",
-      "E.",
-      "Written Public Comments \u2013 Submissions to Council",
+      "Fire Station #3 Update",
       "3.",
       "Adjournment"
     ]
   },
   "meetings": [
+    {
+      "format": "html",
+      "time": "4:00 pm",
+      "session_type": "Work Session",
+      "body": "City Council",
+      "location": "Council Chambers",
+      "sections": [
+        {
+          "level": 1,
+          "title": "Work Session",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Tuesday December 8, 2026",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Downman House Tour (on site)",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "1501 Gateway Boulevard, Driveway Entrance",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "5:30 pm",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "City Hall Large Conference Room",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Second Floor",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Call to Order",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Topics",
+          "subitems": [
+            {
+              "level": 2,
+              "title": "Public Safety Update",
+              "documents": []
+            },
+            {
+              "level": 2,
+              "title": "Transportation Discussion",
+              "documents": []
+            },
+            {
+              "level": 2,
+              "title": "Fire Station #3 Update",
+              "documents": []
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "title": "Adjournment",
+          "subitems": []
+        }
+      ],
+      "raw_text": "Agenda - 12/08/2026 City of Fredericksburg, Virginia Hon. Kerry P. Devine, Mayor Hon. Charlie L. Frye, Jr., Vice-Mayor, Ward Four Hon. Jannan W. Holmes, At-Large Hon. Dr. Will B. Mackintosh, At-Large Hon. Matt D. Rowe, Ward One Hon. Joy Y. Crump, Ward Two Hon. Susanna R. Finn, Ward Three City Council AGENDA Council Chambers 715 Princess Anne Street Fredericksburg, Virginia 22401 Work Session Tuesday December 8, 2026 4:00 pm Downman House Tour (on site) 1501 Gateway Boulevard, Driveway Entrance 5:30 pm City Hall Large Conference Room Second Floor 1. Call to Order 2. Topics A. Public Safety Update B. Transportation Discussion C. Fire Station #3 Update 3. Adjournment",
+      "lines": [
+        "Agenda - 12/08/2026",
+        "City of Fredericksburg, Virginia",
+        "Hon. Kerry P. Devine, Mayor",
+        "Hon. Charlie L. Frye, Jr., Vice-Mayor, Ward Four",
+        "Hon. Jannan W. Holmes, At-Large",
+        "Hon. Dr. Will B. Mackintosh, At-Large",
+        "Hon. Matt D. Rowe, Ward One",
+        "Hon. Joy Y. Crump, Ward Two",
+        "Hon. Susanna R. Finn, Ward Three",
+        "City Council",
+        "AGENDA",
+        "Council Chambers",
+        "715 Princess Anne Street",
+        "Fredericksburg, Virginia \u00a022401",
+        "Work Session",
+        "Tuesday December 8, 2026",
+        "4:00 pm",
+        "Downman House Tour (on site)",
+        "1501 Gateway Boulevard, Driveway Entrance",
+        "5:30 pm",
+        "City Hall Large Conference Room",
+        "Second Floor",
+        "1.",
+        "Call to Order",
+        "2.",
+        "Topics",
+        "A.",
+        "Public Safety Update",
+        "B.",
+        "Transportation Discussion",
+        "C.",
+        "Fire Station #3 Update",
+        "3.",
+        "Adjournment"
+      ],
+      "url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Agenda/_12082026-2226?html=true",
+      "date": "2026-12-08",
+      "agenda_id": "2226"
+    },
+    {
+      "format": "html",
+      "date_label": "December 8, 2026",
+      "time": "7:30 pm",
+      "presiding": "Mayor Kerry P. Devine",
+      "session_type": "Work Session",
+      "body": "City Council",
+      "location": "Council Chambers",
+      "sections": [
+        {
+          "level": 1,
+          "title": "Call to Order",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Invocation",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Pledge of Allegiance",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Presentations",
+          "subitems": [
+            {
+              "level": 2,
+              "title": "Flag Retirement Boxes \u2013 Johnathan Hough, Life Scout with Troop 170",
+              "documents": []
+            },
+            {
+              "level": 2,
+              "title": "Transportation Updates \u2013 Charlie Payne, Commonwealth Transportation Board Member",
+              "documents": []
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "title": "Consent Agenda",
+          "subitems": [
+            {
+              "level": 2,
+              "title": "Transmittal of Council Calendar for 2027",
+              "documents": [
+                "5A 2027 Council Calendar_Meeting Schedule.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Resolution 26-__, Adding City Streets to the Urban Maintenance Inventory",
+              "documents": [
+                "5B B. Resolution 26-- Adding City Streets to the Urban Maintenance Inventory.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Transmittal of Board and Commission Minutes",
+              "documents": [
+                "2026-10-12 APVD Minutes - Regular Meeting.pdf",
+                "Clean and Green Commission October 2026 Meeting Minutes.pdf",
+                "Approved Economic Development Authority Minutes-October 5, 2026.pdf",
+                "20261007 FXBGO! PTAB October Presentation.pdf",
+                "20261007 PTAB Minutes ADOPTED SIGNED.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "title": "Public Hearing",
+          "subitems": [
+            {
+              "level": 2,
+              "title": "Resolution 26-__, Second Read, Granting a Non-Exclusive Stormwater Easement to FXBG Opportunity LLC to Connect to and Utilize Stormwater Facilities at James Monroe High School \u2013 Held Open from the November 9, 2026, Council Meeting",
+              "documents": [
+                "6A Resolution Granting a Non-Exclusive Stormwater Easement.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Ordinance 26-__, Second Read, Providing for the Issuance and Sale of a Water and Sewer System Revenue Bond of the City of Fredericksburg, Virginia, In an Amount Not to Exceed $60,000,000 and the Form, Details, and Payment Thereof \u2013 Held Open from the November 9, 2026 Council Meeting",
+              "documents": [
+                "6B Ordinance Providing for the Issuance and Sale of a Water and Sewer System Revenue Bond of the City of Fredericksburg, Virginia,.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Ordinance 26-__, First Read, Amending Fredericksburg City Code, Chapter 72 (Unified Development Ordinance) at \u00a7 72-31, Residential Zoning Districts; \u00a7 72-41, Principal Use Standards; \u00a7 72-84, \u201cDefinitions\u201d; and \u00a7 72-A to Modify Single-Family Dwelling Regulations and Form-Based Code Standards",
+              "documents": [
+                "6C Ordinance Amending Fredericksburg City Code, Chapter 72.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "title": "Comments from the Public",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Council Agenda",
+          "subitems": [
+            {
+              "level": 2,
+              "title": "CSX Idling Rail Cars \u2013 Vice-Mayor Frye",
+              "documents": []
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "title": "Minutes",
+          "subitems": [
+            {
+              "level": 2,
+              "title": "Council Work Session \u2013 March 10, 2026",
+              "documents": [
+                "03-10-26 Work Session Minutes.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Council Work Session \u2013 March 31, 2026",
+              "documents": [
+                "03-31-26 Work Session Minutes.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Council Work Session \u2013 April 14, 2026",
+              "documents": [
+                "04-14-26 Work Session Minutes.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Council Work Session \u2013 April 21, 2026",
+              "documents": [
+                "04-21-26 Work Session Minutes.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Council Work Session \u2013 April 28, 2026",
+              "documents": [
+                "04-28-26 Work Session Minutes.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Council Work Session \u2013 May 12, 2026",
+              "documents": [
+                "05-12-26 Work Session Minutes.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Council Work Session \u2013 May 26, 2026",
+              "documents": [
+                "05-26-2026 Work Session Minutes.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Council Work Session \u2013 November 10, 2026",
+              "documents": [
+                "11-10-26 Work Session Minutes.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Council Regular Session \u2013 November 27, 2026",
+              "documents": [
+                "11-10-26 Regular Session Minutes.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "title": "Boards and Commission Appointments",
+          "subitems": [
+            {
+              "level": 2,
+              "title": "Virginia Railway Express Operations Board \u2013 Council member representatives switching roles - Councilor Mackintosh",
+              "documents": []
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "title": "City Manager Agenda",
+          "subitems": [
+            {
+              "level": 2,
+              "title": "Area 8 Dixon Street / Mayfield Small Area Plan Zoning Map Amendment Ordinance 26-__, Second Read, Rezoning 44 Parcels Approximately 33.14 Acres of Land Located in Planning Area 8 from Residential-4, Industrial-1, and Commercial Highway to Creative Maker District, as Recommended in the Draft Small Area Plan for Area 8",
+              "documents": [
+                "11A Ordinance Area 8 Dixon Street Mayfield Small Area Plan Zoning Map Amendmen.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Resolution 26-__, Initiating an Amendment to Comprehensive Plan Area 4 Small Area Plan, to Modify the Transect Designation from T-3 Sub-Urban to T-4 General-Urban for an Age Restricted Multifamily Housing Development for the Proposed Embrey Reserve Project",
+              "documents": [
+                "11B Resolution 26- Initiating an Amendment to Comprehensive Plan Area 4 Small Area Plan.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Ordinance 26-__, First and Second Read, Amending City Code, Chapter 70 (Taxation) at Section 70-396 (Circuses, shows and speedways) to Remove the Requirement of a Specific License Tax for Performances other than Circuses, and Co-occurring Shows, and Speedways",
+              "documents": [
+                "11C Ordinance Amendment to City Code Sec 70-396.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Resolution 26-__, Appointing Vision Government Services, Incorporated the Assessor for the General Property Re-assessment Effective July 1, 2028",
+              "documents": [
+                "11D Appointing Vision as Assessor.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Presentation on Comprehensive Annual Financial Report \u2013 Andrew Grossnickle with Robinson, Farmer, Cox Associates",
+              "documents": []
+            },
+            {
+              "level": 2,
+              "title": "Transmittal of Council Calendars",
+              "documents": [
+                "11F Calendars.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "title": "Closed Session",
+          "subitems": [
+            {
+              "level": 2,
+              "title": "Closed meeting on Real Property per Virginia Code \u00a7 2.2-3711(A)(3) disposition of publicly held real property for the purpose of advancing a potential public-private facility proposal where discussion in an open meeting would adversely affect the bargaining position or negotiating strategy of the City Council and Prospective Business \u00acper Virginia Code \u00a7 2.2-3711(A)(5) Discussion concerning a prospective business or industry or the expansion of an existing business or industry where no previous announcement has been made of the business\u2019 or industry\u2019s interest in locating or expanding its facilities in the community, specifically, a prospective public-private facility proposal.",
+              "documents": [
+                "12A 2026.12.3 Closed Meeting Motion Item 1.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Closed Meeting on Real Property per Virginia Code \u00a7 2.2-3711(A)(3) Discussion or consideration of the acquisition of real property for a public purpose, specifically, two separate parcels associated with separate utility capital improvements for proposed relocation of a pump station and relocation and improvement of a water line, where discussion in an open meeting would adversely affect the bargaining position or negotiating strategy of the City Council.",
+              "documents": [
+                "12B 2026.12.3 Closed Meeting Motion Items 2 and 3.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Resolution 26-__, Certification of Closed Meeting",
+              "documents": [
+                "12C 2026.12.3 Closed Meeting Cert Resolution.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "title": "Adjournment",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "CITY COUNCIL MEETINGS CAN BE VIEWED ON THE FREDERICKSBURG GOVERNMENT ACCESS CHANNEL ON COX CHANNEL 84 AND VERIZON CHANNEL 42 and www.regionalwebtv.com/fredcc.",
+          "subitems": []
+        }
+      ],
+      "raw_text": "Agenda - 12/08/2026 City of Fredericksburg, Virginia Hon. Kerry P. Devine, Mayor Hon. Charlie L. Frye, Jr., Vice-Mayor, Ward Four Hon. Jannan W. Holmes, At-Large Hon. Dr. Will B. Mackintosh, At-Large Hon. Matt D. Rowe, Ward One Hon. Joy Y. Crump, Ward Two Hon. Susanna R. Finn, Ward Three City Council AGENDA Council Chambers 715 Princess Anne Street Fredericksburg, Virginia 22401 December 8, 2026 7:30 pm Mayor Kerry P. Devine, Presiding 1. Call to Order 2. Invocation Vice-Mayor Charlie L. Frye, Jr. 3. Pledge of Allegiance Councilor Jannan W. Holmes 4. Presentations A. Flag Retirement Boxes \u2013 Johnathan Hough, Life Scout with Troop 170 B. Transportation Updates \u2013 Charlie Payne, Commonwealth Transportation Board Member 5. Consent Agenda A. Transmittal of Council Calendar for 2027 Documents: 5A 2027 Council Calendar_Meeting Schedule.pdf B. Resolution 26-__, Adding City Streets to the Urban Maintenance Inventory Documents: 5B B. Resolution 26-- Adding City Streets to the Urban Maintenance Inventory.pdf C. Transmittal of Board and Commission Minutes C.i. Architectural Review Board \u2013 October 12, 2026 Documents: 2026-10-12 APVD Minutes - Regular Meeting.pdf C.ii. Clean and Green Commission \u2013 October 5, 2026 Documents: Clean and Green Commission October 2026 Meeting Minutes.pdf C.iii. Economic Development Authority \u2013 October 5, 2026 Documents: Approved Economic Development Authority Minutes-October 5, 2026.pdf C.iv. Public Transit Advisory Board \u2013 October 7, 2026 Documents: 20261007 FXBGO! PTAB October Presentation.pdf 20261007 PTAB Minutes ADOPTED SIGNED.pdf 6. Public Hearing People who wish to participate remotely in the public hearing may send their comments in writing by 1) U.S. Mail or 2) email to the Clerk of Council. Written comments must be received no later than 1:30 p.m. on the meeting date. Written comments intended for a public hearing must be clearly identified. Written comments received on time will be read aloud during the public hearing. These rules apply to public comments: the person must identify themself by name and address, including zip code, limit remarks to five (5) minutes for speakers attending in person and three (3) minutes for submitted letters (read aloud), and comments must address a topic of City business. Decorum in the Council Chambers will be maintained. Comments that are not relevant to City business and behavior that is disruptive are inappropriate and out of order. A. Resolution 26-__, Second Read, Granting a Non-Exclusive Stormwater Easement to FXBG Opportunity LLC to Connect to and Utilize Stormwater Facilities at James Monroe High School \u2013 Held Open from the November 9, 2026, Council Meeting Documents: 6A Resolution Granting a Non-Exclusive Stormwater Easement.pdf B. Ordinance 26-__, Second Read, Providing for the Issuance and Sale of a Water and Sewer System Revenue Bond of the City of Fredericksburg, Virginia, In an Amount Not to Exceed $60,000,000 and the Form, Details, and Payment Thereof \u2013 Held Open from the November 9, 2026 Council Meeting Documents: 6B Ordinance Providing for the Issuance and Sale of a Water and Sewer System Revenue Bond of the City of Fredericksburg, Virginia,.pdf C. Ordinance 26-__, First Read, Amending Fredericksburg City Code, Chapter 72 (Unified Development Ordinance) at \u00a7 72-31, Residential Zoning Districts; \u00a7 72-41, Principal Use Standards; \u00a7 72-84, \u201cDefinitions\u201d; and \u00a7 72-A to Modify Single-Family Dwelling Regulations and Form-Based Code Standards Documents: 6C Ordinance Amending Fredericksburg City Code, Chapter 72.pdf 7. Comments from the Public City Council provides this opportunity each regular meeting for comments from people who have signed up with the Clerk of Council to speak before the start of the meeting. To be fair to everyone, please observe the five-minute time limit and yield the floor when the Clerk of Council indicates that your time has expired. Decorum in the Council Chambers will be maintained. Comments that are not relevant to City business and behavior that is disruptive are inappropriate and out of order. People who wish to participate remotely in the public comment period may send their comments in writing by 1) U.S. Mail or 2) email to the Clerk of Council. Written comments must be received no later than 1:30 p.m. on the meeting date . Written comments received on time will be read aloud during the public comment portion of the City Council meeting. These rules apply to remote public comments: the person must identify themself by name and address, including zip code, and limit remarks to three (3) minutes for submitted letters (read aloud) with a 40-minute cap on read letters. 8. Council Agenda A. CSX Idling Rail Cars \u2013 Vice-Mayor Frye 9. Minutes A. Council Work Session \u2013 March 10, 2026 Documents: 03-10-26 Work Session Minutes.pdf B. Council Work Session \u2013 March 31, 2026 Documents: 03-31-26 Work Session Minutes.pdf C. Council Work Session \u2013 April 14, 2026 Documents: 04-14-26 Work Session Minutes.pdf D. Council Work Sessi...[truncated]",
+      "lines": [
+        "Agenda - 12/08/2026",
+        "City of Fredericksburg, Virginia",
+        "Hon. Kerry P. Devine, Mayor",
+        "Hon. Charlie L. Frye, Jr., Vice-Mayor, Ward Four",
+        "Hon. Jannan W. Holmes, At-Large",
+        "Hon. Dr. Will B. Mackintosh, At-Large",
+        "Hon. Matt D. Rowe, Ward One",
+        "Hon. Joy Y. Crump, Ward Two",
+        "Hon. Susanna R. Finn, Ward Three",
+        "City Council",
+        "AGENDA",
+        "Council Chambers",
+        "715 Princess Anne Street",
+        "Fredericksburg, Virginia \u00a022401",
+        "December 8, 2026",
+        "7:30 pm",
+        "Mayor Kerry P. Devine, Presiding",
+        "1.",
+        "Call to Order",
+        "2.",
+        "Invocation",
+        "Vice-Mayor Charlie L. Frye, Jr.",
+        "3.",
+        "Pledge of Allegiance",
+        "Councilor Jannan W. Holmes",
+        "4.",
+        "Presentations",
+        "A.",
+        "Flag Retirement Boxes \u2013 Johnathan Hough, Life Scout with Troop 170",
+        "B.",
+        "Transportation Updates \u2013 Charlie Payne, Commonwealth Transportation Board Member",
+        "5.",
+        "Consent Agenda",
+        "A.",
+        "Transmittal of Council Calendar for 2027",
+        "Documents:",
+        "5A 2027 Council Calendar_Meeting Schedule.pdf",
+        "B.",
+        "Resolution 26-__, Adding City Streets to the Urban Maintenance Inventory",
+        "Documents:",
+        "5B B. Resolution 26-- Adding City Streets to the Urban Maintenance Inventory.pdf",
+        "C.",
+        "Transmittal of Board and Commission Minutes",
+        "C.i.",
+        "Architectural Review Board \u2013 October 12, 2026",
+        "Documents:",
+        "2026-10-12 APVD Minutes - Regular Meeting.pdf",
+        "C.ii.",
+        "Clean and Green Commission \u2013 October 5, 2026",
+        "Documents:",
+        "Clean and Green Commission October 2026 Meeting Minutes.pdf",
+        "C.iii.",
+        "Economic Development Authority \u2013 October 5, 2026",
+        "Documents:",
+        "Approved Economic Development Authority Minutes-October 5, 2026.pdf",
+        "C.iv.",
+        "Public Transit Advisory Board \u2013 October 7, 2026",
+        "Documents:",
+        "20261007 FXBGO! PTAB October Presentation.pdf",
+        "20261007 PTAB Minutes ADOPTED  SIGNED.pdf",
+        "6.",
+        "Public Hearing",
+        "People who wish to participate remotely in the public hearing may send their comments in writing by 1) U.S. Mail or 2) email to the Clerk of Council.",
+        "Written comments must be received no later than 1:30 p.m. on the meeting date.",
+        "Written comments intended for a public hearing must be clearly identified. Written comments received on time will be read aloud during the public hearing. These rules apply to public comments: the person must identify themself by name and address, including zip code, limit remarks to five (5) minutes for speakers attending in person and three (3) minutes for submitted letters (read aloud), and comments must address a topic of City business. Decorum in the Council Chambers will be maintained. Comments that are not relevant to City business and behavior that is disruptive are inappropriate and out of order.",
+        "A.",
+        "Resolution 26-__, Second Read, Granting a Non-Exclusive Stormwater Easement to FXBG Opportunity LLC to Connect to and Utilize Stormwater Facilities at James Monroe High School \u2013 Held Open from the November 9, 2026, Council Meeting",
+        "Documents:",
+        "6A Resolution Granting a Non-Exclusive Stormwater Easement.pdf",
+        "B.",
+        "Ordinance 26-__, Second Read, Providing for the Issuance and Sale of a Water and Sewer System Revenue Bond of the City of Fredericksburg, Virginia, In an Amount Not to Exceed $60,000,000 and the Form, Details, and Payment Thereof \u2013 Held Open from the November 9, 2026 Council Meeting",
+        "Documents:",
+        "6B Ordinance Providing for the Issuance and Sale of a Water and Sewer System Revenue Bond of the City of Fredericksburg, Virginia,.pdf",
+        "C.",
+        "Ordinance 26-__, First Read, Amending Fredericksburg City Code, Chapter 72 (Unified Development Ordinance) at \u00a7 72-31, Residential Zoning Districts; \u00a7 72-41, Principal Use Standards; \u00a7 72-84, \u201cDefinitions\u201d; and \u00a7 72-A to Modify Single-Family Dwelling Regulations and Form-Based Code Standards",
+        "Documents:",
+        "6C Ordinance Amending Fredericksburg City Code, Chapter 72.pdf",
+        "7.",
+        "Comments from the Public",
+        "City Council provides this opportunity each regular meeting for comments from people who have signed up with the Clerk of Council to speak before the start of the meeting. To be fair to everyone, please observe the five-minute time limit and yield the floor when the Clerk of Council indicates that your time has expired. Decorum in the Council Chambers will be maintained. Comments that are not relevant to City business and behavior that is disruptive are inappropriate and out of order.",
+        "People who wish to participate remotely in the public comment period may send their comments in writing by 1) U.S. Mail or 2) email to the Clerk of Council.",
+        "Written comments must be received no later than",
+        "1:30 p.m. on the meeting date",
+        ". Written comments received on time will be read aloud during the public comment portion of the City Council meeting. These rules apply to remote public comments: the person must identify themself by name and address, including zip code, and limit remarks to three (3) minutes for submitted letters (read aloud) with a 40-minute cap on read letters.",
+        "8.",
+        "Council Agenda",
+        "A.",
+        "CSX Idling Rail Cars \u2013 Vice-Mayor Frye",
+        "9.",
+        "Minutes",
+        "A.",
+        "Council Work Session \u2013 March 10, 2026",
+        "Documents:",
+        "03-10-26 Work Session Minutes.pdf",
+        "B.",
+        "Council Work Session \u2013 March 31, 2026",
+        "Documents:",
+        "03-31-26 Work Session Minutes.pdf",
+        "C.",
+        "Council Work Session \u2013 April 14, 2026",
+        "Documents:",
+        "04-14-26 Work Session Minutes.pdf",
+        "D.",
+        "Council Work Session \u2013 April 21, 2026",
+        "Documents:",
+        "04-21-26 Work Session Minutes.pdf",
+        "E.",
+        "Council Work Session \u2013 April 28, 2026",
+        "Documents:",
+        "04-28-26 Work Session Minutes.pdf",
+        "F.",
+        "Council Work Session \u2013 May 12, 2026",
+        "Documents:",
+        "05-12-26 Work Session Minutes.pdf",
+        "G.",
+        "Council Work Session \u2013 May 26, 2026",
+        "Documents:",
+        "05-26-2026 Work Session Minutes.pdf",
+        "H.",
+        "Council Work Session \u2013 November 10, 2026",
+        "Documents:",
+        "11-10-26 Work Session Minutes.pdf",
+        "I.",
+        "Council Regular Session \u2013 November 27, 2026",
+        "Documents:",
+        "11-10-26 Regular Session Minutes.pdf",
+        "10.",
+        "Boards and Commission Appointments",
+        "A.",
+        "Virginia Railway Express Operations Board \u2013 Council member representatives switching roles - Councilor Mackintosh",
+        "11.",
+        "City Manager Agenda",
+        "A.",
+        "Area 8 Dixon Street / Mayfield Small Area Plan Zoning Map Amendment Ordinance 26-__, Second Read, Rezoning 44 Parcels Approximately 33.14 Acres of Land Located in Planning Area 8 from Residential-4, Industrial-1, and Commercial Highway to Creative Maker District, as Recommended in the Draft Small Area Plan for Area 8",
+        "Documents:",
+        "11A  Ordinance Area 8 Dixon Street  Mayfield Small Area Plan Zoning Map Amendmen.pdf",
+        "B.",
+        "Resolution 26-__, Initiating an Amendment to Comprehensive Plan Area 4 Small Area Plan, to Modify the Transect Designation from T-3 Sub-Urban to T-4 General-Urban for an Age Restricted Multifamily Housing Development for the Proposed Embrey Reserve Project",
+        "Documents:",
+        "11B Resolution 26-  Initiating an Amendment to Comprehensive Plan Area 4 Small Area Plan.pdf",
+        "C.",
+        "Ordinance 26-__, First and Second Read, Amending City Code, Chapter 70 (Taxation) at Section 70-396 (Circuses, shows and speedways) to Remove the Requirement of a Specific License Tax for Performances other than Circuses, and Co-occurring Shows, and Speedways",
+        "Documents:",
+        "11C Ordinance Amendment to City Code Sec 70-396.pdf",
+        "D.",
+        "Resolution 26-__, Appointing Vision Government Services, Incorporated the Assessor for the General Property Re-assessment Effective July 1, 2028",
+        "Documents:",
+        "11D Appointing Vision as Assessor.pdf",
+        "E.",
+        "Presentation on Comprehensive Annual Financial Report \u2013 Andrew Grossnickle with Robinson, Farmer, Cox Associates",
+        "F.",
+        "Transmittal of Council Calendars",
+        "Documents:",
+        "11F Calendars.pdf",
+        "12.",
+        "Closed Session",
+        "A.",
+        "Closed meeting on Real Property per Virginia Code \u00a7 2.2-3711(A)(3) disposition of publicly held real property for the purpose of advancing a potential public-private facility proposal where discussion in an open meeting would adversely affect the bargaining position or negotiating strategy of the City Council and Prospective Business \u00acper Virginia Code \u00a7 2.2-3711(A)(5) Discussion concerning a prospective business or industry or the expansion of an existing business or industry where no previous announcement has been made of the business\u2019 or industry\u2019s interest in locating or expanding its facilities in the community, specifically, a prospective public-private facility proposal.",
+        "Documents:",
+        "12A  2026.12.3 Closed Meeting Motion Item 1.pdf",
+        "B.",
+        "Closed Meeting on Real Property per Virginia Code \u00a7 2.2-3711(A)(3) Discussion or consideration of the acquisition of real property for a public purpose, specifically, two separate parcels associated with separate utility capital improvements for proposed relocation of a pump station and relocation and improvement of a water line, where discussion in an open meeting would adversely affect the bargaining position or negotiating strategy of the City Council.",
+        "Documents:",
+        "12B  2026.12.3 Closed Meeting Motion Items 2 and 3.pdf",
+        "C.",
+        "Resolution 26-__, Certification of Closed Meeting",
+        "Documents:",
+        "12C  2026.12.3 Closed Meeting Cert Resolution.pdf",
+        "13.",
+        "Adjournment",
+        "14.",
+        "CITY COUNCIL MEETINGS CAN BE VIEWED ON THE FREDERICKSBURG GOVERNMENT ACCESS CHANNEL ON COX CHANNEL 84 AND VERIZON CHANNEL 42 and www.regionalwebtv.com/fredcc."
+      ],
+      "url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Agenda/_12082026-2227?html=true",
+      "date": "2026-12-08",
+      "agenda_id": "2227"
+    },
     {
       "format": "pdf",
       "sections": [],
@@ -1181,504 +1750,6 @@
       "url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Agenda/_11042026-2219?html=true",
       "date": "2026-11-04",
       "agenda_id": "2219"
-    },
-    {
-      "format": "html",
-      "session_type": "Regular Session",
-      "body": "Planning Commission",
-      "sections": [
-        {
-          "level": 1,
-          "title": "Call to Order",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Pledge Of Allegiance",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Determination of a Quorum",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Approval of Agenda",
-          "subitems": [
-            {
-              "level": 2,
-              "title": "Agenda",
-              "documents": [
-                "2026-10-28 Agenda.pdf"
-              ]
-            }
-          ]
-        },
-        {
-          "level": 1,
-          "title": "Discussion of Potential Policies, Ordinances or Applications",
-          "subitems": [
-            {
-              "level": 2,
-              "title": "Commercial Corridors Update",
-              "documents": []
-            }
-          ]
-        },
-        {
-          "level": 1,
-          "title": "Declaration of Conflict of Interest and Disclosures of Contact",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "General Public Comment",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Public Hearing",
-          "subitems": [
-            {
-              "level": 2,
-              "title": "Unified Development Ordinance Text Amendment \u2013 UDOTA FY27-02",
-              "documents": [
-                "1 2026-10-28 PC Staff Memo 2 over 2s and FBC.pdf",
-                "2 2026-09-16 Draft Ordinance UDOTA Stacked Townhouses and FBC.pdf"
-              ]
-            }
-          ]
-        },
-        {
-          "level": 1,
-          "title": "Other Business",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Approval Of Minutes",
-          "subitems": [
-            {
-              "level": 2,
-              "title": "September 9, 2026, Regular Meeting Minutes",
-              "documents": [
-                "2026-09-09 Draft Minutes Regular Meeting.pdf"
-              ]
-            },
-            {
-              "level": 2,
-              "title": "September 23, 2026, Regular Meeting Minutes",
-              "documents": [
-                "2026-09-23 Draft Minutes Regular Meeting.pdf"
-              ]
-            },
-            {
-              "level": 2,
-              "title": "October 14, 2026 Regular Meeting Minutes",
-              "documents": [
-                "2026-10-14 Draft Minutes Regular Meeting.pdf"
-              ]
-            }
-          ]
-        },
-        {
-          "level": 1,
-          "title": "Planning Commissioner Items",
-          "subitems": [
-            {
-              "level": 2,
-              "title": "Chairman Comments",
-              "documents": []
-            },
-            {
-              "level": 2,
-              "title": "Commissioner Comments",
-              "documents": []
-            }
-          ]
-        },
-        {
-          "level": 1,
-          "title": "Planning Director Items",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Adjournment",
-          "subitems": []
-        }
-      ],
-      "raw_text": "Agenda - 10/28/2026 PLANNING COMMISSION AGENDA October 28, 2026 6:30 P.M. PLANNING COMMISSION MEETINGS CAN BE VIEWED ON THE FREDERICKSBURG GOVERNMENT ACCESS CHANNEL ON COX CHANNEL 84 AND VERIZON CHANNEL 42 and www.regionalwebtv.com/fredpc . 1. Call to Order 2. Pledge Of Allegiance 3. Determination of a Quorum 4. Approval of Agenda 4.A. Agenda Documents: 2026-10-28 Agenda.pdf 5. Discussion of Potential Policies, Ordinances or Applications 5.A. Commercial Corridors Update 6. Declaration of Conflict of Interest and Disclosures of Contact 7. General Public Comment A general public comment period is provided at each regular meeting for comments by citizens regarding any matter related to Commission business that is not listed on the agenda for Public Hearing. The Chair will request that speakers state their name, address and zip code; observe the five-minute time limit; and yield the floor when the Clerk indicates that their time has expired. No dialogue between speakers will be permitted. Citizens who wish to make general public comments without attending the meeting will be able to send their comments in writing by (1) delivering to the Community Planning and Building office located at 601 Caroline Street - 4th Floor, (2) U.S. Mail at 601 Caroline Street, Suite 400, Fredericksburg, VA 22401, or (3) email to [email protected] . Comments must be received by 2:30 p.m. the day of the meeting. In written public comments, the writer must identify themselves by name, address, and zip code. Such comments will be forwarded to the Planning Commission and will be available for public inspection upon request. Public comments submitted during the meeting or through the Facebook Live streaming video, will not be considered part of the official public comments of the meeting. 8. Public Hearing Any person may speak at a public hearing for up to five minutes. An applicant in a land use case may give an opening presentation of the case for up to 15 minutes, regardless of the number of speakers the applicant chooses to give the presentation, and may give a response after all citizens have spoken, for up to five minutes, regardless of the number of speakers the applicant chooses to give the response. The Chairman may suspend these rules in order to adapt them to any special situation. Any written comments submitted on a hearing item must include the name, address, and zip code, of the commenter, and shall be submitted by (1) email to [email protected] , (2) U.S. Mail addressed to: 601 Caroline Street, Suite 400, Fredericksburg, VA 22401, or (3) delivered to the Community Planning and Building office located at 601 Caroline Street - 4th Floor by 2:30 PM the day of the meeting. Any written comments received will be forwarded to the Planning Commission and will be available for public inspection upon request. Public comments submitted during the meeting or through the Facebook Live streaming video will not be considered part of the official public comments of the meeting. Persons requiring accommodations to facilitate participation at the public hearing or have questions are encouraged to call Planning Services at 540-372-1179 (5 days prior for accommodations). 8.A. Unified Development Ordinance Text Amendment \u2013 UDOTA FY27-02 The City proposes to amend the Unified Development Ordinance Chapter 72 at City Code \u00a7 72-31, Residential Zoning Districts; City Code \u00a7 72-41, Principal Use Standards; City Code \u00a7 72-84, \u201cDefinitions\u201d; and City Code \u00a7 72-A to modify single-family dwelling regulations and Form-Based Code standards. Documents: 1 2026-10-28 PC Staff Memo 2 over 2s and FBC.pdf 2 2026-09-16 Draft Ordinance UDOTA Stacked Townhouses and FBC.pdf 9. Other Business 10. Approval Of Minutes 10.A. September 9, 2026, Regular Meeting Minutes Documents: 2026-09-09 Draft Minutes Regular Meeting.pdf 10.B. September 23, 2026, Regular Meeting Minutes Documents: 2026-09-23 Draft Minutes Regular Meeting.pdf 10.C. October 14, 2026 Regular Meeting Minutes Documents: 2026-10-14 Draft Minutes Regular Meeting.pdf 11. Planning Commissioner Items 11.A. Chairman Comments 11.B. Commissioner Comments 12. Planning Director Items 13. Adjournment The next Planning Commission Regular Meeting is scheduled for Wednesday, November 18, 2026, at 6:30 p.m. PLANNING COMMISSION MEETINGS CAN BE VIEWED ON THE FREDERICKSBURG GOVERNMENT ACCESS CHANNEL ON COX CHANNEL 84 AND VERIZON CHANNEL 42 and www.regionalwebtv.com/fredpc .",
-      "lines": [
-        "Agenda - 10/28/2026",
-        "PLANNING COMMISSION",
-        "AGENDA",
-        "October 28, 2026",
-        "6:30 P.M.",
-        "PLANNING COMMISSION MEETINGS CAN BE VIEWED ON THE FREDERICKSBURG GOVERNMENT ACCESS CHANNEL ON COX CHANNEL 84 AND VERIZON CHANNEL 42 and",
-        "www.regionalwebtv.com/fredpc",
-        ".",
-        "1.",
-        "Call to Order",
-        "2.",
-        "Pledge Of Allegiance",
-        "3.",
-        "Determination of a Quorum",
-        "4.",
-        "Approval of Agenda",
-        "4.A.",
-        "Agenda",
-        "Documents:",
-        "2026-10-28 Agenda.pdf",
-        "5.",
-        "Discussion of Potential Policies, Ordinances or Applications",
-        "5.A.",
-        "Commercial Corridors Update",
-        "6.",
-        "Declaration of Conflict of Interest and Disclosures of Contact",
-        "7.",
-        "General Public Comment",
-        "A general public comment period is provided at each regular meeting for comments by citizens regarding any matter related to Commission business that is not listed on the agenda for Public Hearing. \u00a0The Chair will request that speakers state their name, address and zip code; observe the five-minute time limit; and yield the floor when the Clerk indicates that their time has expired. \u00a0No dialogue between speakers will be permitted.",
-        "Citizens who wish to make general public comments without attending the meeting will be able to send their comments in writing by (1) delivering to the Community Planning and Building office located at 601 Caroline Street - 4th Floor, (2) U.S. Mail at 601 Caroline Street, Suite 400, Fredericksburg, VA 22401, or (3) email to",
-        "[email\u00a0protected]",
-        ". Comments must be received by 2:30 p.m. the day of the meeting. In written public comments, the writer must identify themselves by name, address, and zip code. Such comments will be forwarded to the Planning Commission and will be available for public inspection upon request. Public comments submitted during the meeting or through the Facebook Live streaming video, will not be considered part of the official public comments of the meeting.",
-        "8.",
-        "Public Hearing",
-        "Any person may speak at a public hearing for up to five minutes. \u00a0An applicant in a land use case may give an opening presentation of the case for up to 15 minutes, regardless of the number of speakers the applicant chooses to give the presentation, and may give a response after all citizens have spoken, for up to five minutes, regardless of the number of speakers the applicant chooses to give the response. The Chairman may suspend these rules in order to adapt them to any special situation.",
-        "Any written comments submitted on a hearing item must include the name, address, and zip code, of the commenter, and shall be submitted by (1) email to",
-        "[email\u00a0protected]",
-        ", (2) U.S. Mail addressed to: 601 Caroline Street, Suite 400, Fredericksburg, VA 22401, or (3) delivered to the Community Planning and Building office located at 601 Caroline Street - 4th Floor by 2:30 PM the day of the meeting. Any written comments received will be forwarded to the Planning Commission and will be available for public inspection upon request. Public comments submitted during the meeting or through the Facebook Live streaming video will not be considered part of the official public comments of the meeting.",
-        "Persons requiring accommodations to facilitate participation at the public hearing or have questions are encouraged to call Planning Services at 540-372-1179 (5 days prior for accommodations).",
-        "8.A.",
-        "Unified Development Ordinance Text Amendment \u2013 UDOTA FY27-02",
-        "The City proposes to amend the Unified Development Ordinance Chapter 72 at City Code \u00a7 72-31, Residential Zoning Districts; City Code \u00a7 72-41, Principal Use Standards; City Code \u00a7 72-84, \u201cDefinitions\u201d; and City Code \u00a7 72-A to modify single-family dwelling regulations and Form-Based Code standards.",
-        "Documents:",
-        "1     2026-10-28 PC Staff Memo 2 over 2s and FBC.pdf",
-        "2     2026-09-16 Draft Ordinance UDOTA Stacked Townhouses and FBC.pdf",
-        "9.",
-        "Other Business",
-        "10.",
-        "Approval Of Minutes",
-        "10.A.",
-        "September 9, 2026, Regular Meeting Minutes",
-        "Documents:",
-        "2026-09-09 Draft Minutes Regular Meeting.pdf",
-        "10.B.",
-        "September 23, 2026, Regular Meeting Minutes",
-        "Documents:",
-        "2026-09-23 Draft Minutes Regular Meeting.pdf",
-        "10.C.",
-        "October 14, 2026 Regular Meeting Minutes",
-        "Documents:",
-        "2026-10-14 Draft Minutes Regular Meeting.pdf",
-        "11.",
-        "Planning Commissioner Items",
-        "11.A.",
-        "Chairman Comments",
-        "11.B.",
-        "Commissioner Comments",
-        "12.",
-        "Planning Director Items",
-        "13.",
-        "Adjournment",
-        "The next Planning Commission Regular Meeting is scheduled for Wednesday, November 18, 2026, at 6:30 p.m.",
-        "PLANNING COMMISSION MEETINGS CAN BE VIEWED ON THE FREDERICKSBURG GOVERNMENT ACCESS CHANNEL ON COX CHANNEL 84 AND VERIZON CHANNEL 42 and",
-        "www.regionalwebtv.com/fredpc",
-        "."
-      ],
-      "url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Agenda/_10282026-2216?html=true",
-      "date": "2026-10-28",
-      "agenda_id": "2216"
-    },
-    {
-      "format": "html",
-      "date_label": "October 27, 2026",
-      "time": "7:30 pm",
-      "presiding": "Mayor Kerry P. Devine Presiding",
-      "session_type": "Regular Session",
-      "body": "City Council",
-      "location": "Council Chambers",
-      "sections": [
-        {
-          "level": 1,
-          "title": "Call to Order",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Invocation",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Pledge of Allegiance",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Presentations",
-          "subitems": [
-            {
-              "level": 2,
-              "title": "Wall of Honor Ceremony \u2013 Honorees Juantia Pitchford and Doris Buffett \u2013 Pauline Felder, Memorials Commission Chair",
-              "documents": []
-            },
-            {
-              "level": 2,
-              "title": "Introduction of New Fredericksburg Area Museum Director \u2013 Svetlana Legetic",
-              "documents": []
-            },
-            {
-              "level": 2,
-              "title": "Fredericksburg 300th Anniversary Logo Reveal \u2013 Beth Black, 300th Anniversary Blue Ribbon Steering Committee",
-              "documents": []
-            }
-          ]
-        },
-        {
-          "level": 1,
-          "title": "Consent Agenda",
-          "subitems": [
-            {
-              "level": 2,
-              "title": "Ordinance 26 - __, Second Read, Amending and Re-stating Bi-Monthly Utility Rates on a Monthly Basis in Preparation for Monthly Billing",
-              "documents": [
-                "5A Ordinance for Monthly Utility Billing 2nd Read Update.pdf"
-              ]
-            },
-            {
-              "level": 2,
-              "title": "Resolution 26-__, Second Read, Fiscal Year 2027 Budget Amendment Authorizing the Appropriation of FY 2026 Carryovers and Approving Additional Appropriations for Certain Capital Projects",
-              "documents": [
-                "5B Capital Carryovers.pdf"
-              ]
-            },
-            {
-              "level": 2,
-              "title": "Transmittal of Board and Commission Minutes",
-              "documents": [
-                "2026-09-14 APVD Minutes - Regular Meeting.pdf",
-                "Approved Economic Development Authority Minutes-September 14 2026.pdf"
-              ]
-            }
-          ]
-        },
-        {
-          "level": 1,
-          "title": "Public Hearing",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Comments from the Public",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Council Agenda",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Minutes",
-          "subitems": [
-            {
-              "level": 2,
-              "title": "August 25, 2026 Public Hearing and Regular Session Minutes",
-              "documents": [
-                "08-25-26 Regular Session Minutes.pdf"
-              ]
-            }
-          ]
-        },
-        {
-          "level": 1,
-          "title": "Boards and Commission Appointments",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "City Manager Agenda",
-          "subitems": [
-            {
-              "level": 2,
-              "title": "Resolution 26-__, Approving the Legislative Agenda for the 2027 General Assembly Session",
-              "documents": [
-                "11A Legislative Agenda.pdf"
-              ]
-            },
-            {
-              "level": 2,
-              "title": "Resolution 26-__, Authorizing the City Manager to Sign a Contract with a Company that Produces Public Safety Computer - Aided Dispatch Upgrades.",
-              "documents": [
-                "11B Computer Aided Dispatch Software.pdf"
-              ]
-            },
-            {
-              "level": 2,
-              "title": "Transmittal of Calendars",
-              "documents": [
-                "11C Calendars.pdf"
-              ]
-            }
-          ]
-        },
-        {
-          "level": 1,
-          "title": "Adjournment",
-          "subitems": []
-        }
-      ],
-      "raw_text": "Agenda - 10/27/2026 City of Fredericksburg, Virginia Hon. Kerry P. Devine, Mayor Hon. Charlie L. Frye, Jr., Vice-Mayor, Ward Four Hon. Jannan W. Holmes, At-Large Hon. Dr. Will B. Mackintosh, At-Large Hon. Matt D. Rowe, Ward One Hon. Joy Y. Crump, Ward Two Hon. Susanna R. Finn, Ward Three City Council AGENDA Council Chambers 715 Princess Anne Street Fredericksburg, Virginia 22401 October 27, 2026 7:30 pm Mayor Kerry P. Devine Presiding 1. Call to Order 2. Invocation Vice-Mayor Charlie L. Frye, Jr. 3. Pledge of Allegiance Councilor Jannan W. Holmes 4. Presentations A. Wall of Honor Ceremony \u2013 Honorees Juantia Pitchford and Doris Buffett \u2013 Pauline Felder, Memorials Commission Chair B. Introduction of New Fredericksburg Area Museum Director \u2013 Svetlana Legetic C. Fredericksburg 300th Anniversary Logo Reveal \u2013 Beth Black, 300th Anniversary Blue Ribbon Steering Committee 5. Consent Agenda A. Ordinance 26 - __, Second Read, Amending and Re-stating Bi-Monthly Utility Rates on a Monthly Basis in Preparation for Monthly Billing Documents: 5A Ordinance for Monthly Utility Billing 2nd Read Update.pdf B. Resolution 26-__, Second Read, Fiscal Year 2027 Budget Amendment Authorizing the Appropriation of FY 2026 Carryovers and Approving Additional Appropriations for Certain Capital Projects Documents: 5B Capital Carryovers.pdf C. Transmittal of Board and Commission Minutes C.i. Architectural Review Board September 14, 2026 Documents: 2026-09-14 APVD Minutes - Regular Meeting.pdf C.ii. Economic Development Authority September 14, 2026 Documents: Approved Economic Development Authority Minutes-September 14 2026.pdf 6. Public Hearing People who wish to participate remotely in the public hearing may send their comments in writing by 1) U.S. Mail or 2) email to the Clerk of Council. Written comments must be received no later than 1:30 p.m. on the meeting date. Written comments intended for a public hearing must be clearly identified. Written comments received on time will be read aloud during the public hearing. These rules apply to public comments: the person must identify themself by name and address, including zip code, limit remarks to five (5) minutes for speakers attending in person and three (3) minutes for submitted letters (read aloud), and comments must address a topic of City business. Decorum in the Council Chambers will be maintained. Comments that are not relevant to City business and behavior that is disruptive are inappropriate and out of order. 7. Comments from the Public City Council provides this opportunity each regular meeting for comments from people who have signed up with the Clerk of Council to speak before the start of the meeting. To be fair to everyone, please observe the five-minute time limit and yield the floor when the Clerk of Council indicates that your time has expired. Decorum in the Council Chambers will be maintained. Comments that are not relevant to City business and behavior that is disruptive are inappropriate and out of order. People who wish to participate remotely in the public comment period may send their comments in writing by 1) U.S. Mail or 2) email to the Clerk of Council. Written comments must be received no later than 1:30 p.m. on the meeting date . Written comments received on time will be read aloud during the public comment portion of the City Council meeting. These rules apply to remote public comments: the person must identify themself by name and address, including zip code, and limit remarks to three (3) minutes for submitted letters (read aloud) with a 40-minute cap on read letters. 8. Council Agenda 9. Minutes A. August 25, 2026 Public Hearing and Regular Session Minutes Documents: 08-25-26 Regular Session Minutes.pdf 10. Boards and Commission Appointments 11. City Manager Agenda A. Resolution 26-__, Approving the Legislative Agenda for the 2027 General Assembly Session Documents: 11A Legislative Agenda.pdf B. Resolution 26-__, Authorizing the City Manager to Sign a Contract with a Company that Produces Public Safety Computer - Aided Dispatch Upgrades. Documents: 11B Computer Aided Dispatch Software.pdf C. Transmittal of Calendars Documents: 11C Calendars.pdf 12. Adjournment",
-      "lines": [
-        "Agenda - 10/27/2026",
-        "City of Fredericksburg, Virginia",
-        "Hon. Kerry P. Devine, Mayor",
-        "Hon. Charlie L. Frye, Jr., Vice-Mayor, Ward Four",
-        "Hon. Jannan W. Holmes, At-Large",
-        "Hon. Dr. Will B. Mackintosh, At-Large",
-        "Hon. Matt D. Rowe, Ward One",
-        "Hon. Joy Y. Crump, Ward Two",
-        "Hon. Susanna R. Finn, Ward Three",
-        "City Council",
-        "AGENDA",
-        "Council Chambers",
-        "715 Princess Anne Street",
-        "Fredericksburg, Virginia 22401",
-        "October 27, 2026",
-        "7:30 pm",
-        "Mayor Kerry P. Devine Presiding",
-        "1.",
-        "Call to Order",
-        "2.",
-        "Invocation",
-        "Vice-Mayor Charlie L. Frye, Jr.",
-        "3.",
-        "Pledge of Allegiance",
-        "Councilor Jannan W. Holmes",
-        "4.",
-        "Presentations",
-        "A.",
-        "Wall of Honor Ceremony \u2013 Honorees Juantia Pitchford and Doris Buffett \u2013 Pauline Felder, Memorials Commission Chair",
-        "B.",
-        "Introduction of New Fredericksburg Area Museum Director \u2013 Svetlana Legetic",
-        "C.",
-        "Fredericksburg 300th Anniversary Logo Reveal \u2013 Beth Black, 300th Anniversary Blue Ribbon Steering Committee",
-        "5.",
-        "Consent Agenda",
-        "A.",
-        "Ordinance 26 - __, Second Read, Amending and Re-stating Bi-Monthly Utility Rates on a Monthly Basis in Preparation for Monthly Billing",
-        "Documents:",
-        "5A  Ordinance for Monthly Utility Billing 2nd Read Update.pdf",
-        "B.",
-        "Resolution 26-__, Second Read, Fiscal Year 2027 Budget Amendment Authorizing the Appropriation of FY 2026 Carryovers and Approving Additional Appropriations for Certain Capital Projects",
-        "Documents:",
-        "5B Capital Carryovers.pdf",
-        "C.",
-        "Transmittal of Board and Commission Minutes",
-        "C.i.",
-        "Architectural Review Board September 14, 2026",
-        "Documents:",
-        "2026-09-14 APVD Minutes - Regular Meeting.pdf",
-        "C.ii.",
-        "Economic Development Authority September 14, 2026",
-        "Documents:",
-        "Approved Economic Development Authority Minutes-September 14 2026.pdf",
-        "6.",
-        "Public Hearing",
-        "People who wish to participate remotely in the public hearing may send their comments in writing by 1) U.S. Mail or 2) email to the Clerk of Council.",
-        "Written comments must be received no later than 1:30 p.m. on the meeting date.",
-        "Written comments intended for a public hearing must be clearly identified. Written comments received on time will be read aloud during the public hearing. These rules apply to public comments: the person must identify themself by name and address, including zip code, limit remarks to five (5) minutes for speakers attending in person and three (3) minutes for submitted letters (read aloud), and comments must address a topic of City business. Decorum in the Council Chambers will be maintained. Comments that are not relevant to City business and behavior that is disruptive are inappropriate and out of order.",
-        "7.",
-        "Comments from the Public",
-        "City Council provides this opportunity each regular meeting for comments from people who have signed up with the Clerk of Council to speak before the start of the meeting. To be fair to everyone, please observe the five-minute time limit and yield the floor when the Clerk of Council indicates that your time has expired. Decorum in the Council Chambers will be maintained. Comments that are not relevant to City business and behavior that is disruptive are inappropriate and out of order.",
-        "People who wish to participate remotely in the public comment period may send their comments in writing by 1) U.S. Mail or 2) email to the Clerk of Council.",
-        "Written comments must be received no later than",
-        "1:30 p.m. on the meeting date",
-        ". Written comments received on time will be read aloud during the public comment portion of the City Council meeting. These rules apply to remote public comments: the person must identify themself by name and address, including zip code, and limit remarks to three (3) minutes for submitted letters (read aloud) with a 40-minute cap on read letters.",
-        "8.",
-        "Council Agenda",
-        "9.",
-        "Minutes",
-        "A.",
-        "August 25, 2026 Public Hearing and Regular Session Minutes",
-        "Documents:",
-        "08-25-26 Regular Session Minutes.pdf",
-        "10.",
-        "Boards and Commission Appointments",
-        "11.",
-        "City Manager Agenda",
-        "A.",
-        "Resolution 26-__, Approving the Legislative Agenda for the 2027 General Assembly Session",
-        "Documents:",
-        "11A Legislative Agenda.pdf",
-        "B.",
-        "Resolution 26-__, Authorizing the City Manager to Sign a Contract with a Company that Produces Public Safety Computer - Aided Dispatch Upgrades.",
-        "Documents:",
-        "11B Computer Aided Dispatch Software.pdf",
-        "C.",
-        "Transmittal of Calendars",
-        "Documents:",
-        "11C Calendars.pdf",
-        "12.",
-        "Adjournment"
-      ],
-      "url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Agenda/_10272026-2217?html=true",
-      "date": "2026-10-27",
-      "agenda_id": "2217",
-      "youtube_url": "https://www.youtube.com/watch?v=TBLxU7_-HNo",
-      "short_url": "https://www.youtube.com/watch?v=HdMxHRO0DjQ",
-      "vimeo_id": "1240030838",
-      "vimeo_event_url": "https://vimeo.com/event/898581",
-      "video_clips": [
-        {
-          "section_title": "Wall of Honor: Juanita Pitchford",
-          "start_sec": 1825,
-          "end_sec": 1920,
-          "vimeo_id": "1240030838",
-          "vimeo_url": "https://vimeo.com/1240030838#t=1825s",
-          "summary": "Her daughter, Aaliyah Robinson, recalls Juanita Pitchford's work as voter registrar, including helping college students vote where they studied and helping people regain their voting rights after serving their sentences.",
-          "significance": "highlight",
-          "importance": 4,
-          "youtube_url": "https://www.youtube.com/watch?v=TBLxU7_-HNo"
-        },
-        {
-          "section_title": "Wall of Honor: Doris Buffett",
-          "start_sec": 2230,
-          "end_sec": 2365,
-          "vimeo_id": "1240030838",
-          "vimeo_url": "https://vimeo.com/1240030838#t=2230s",
-          "summary": "Mike Zitz, formerly of The Free Lance-Star, and Vice Mayor Chuck Frye recall Doris Buffett's giving: about $1 million so children could swim free at the pool now named for her, and $100 per gun at the first Fredericksburg Gun Give Back (67 guns), money that went to local nonprofits for kids.",
-          "significance": "highlight",
-          "importance": 4,
-          "youtube_url": "https://www.youtube.com/watch?v=TBLxU7_-HNo"
-        },
-        {
-          "section_title": "New FAME President & CEO Introduced",
-          "start_sec": 3310,
-          "end_sec": 3450,
-          "vimeo_id": "1240030838",
-          "vimeo_url": "https://vimeo.com/1240030838#t=3310s",
-          "summary": "Svetlana Legetic, the Fredericksburg Area Museum's new president and CEO, introduces herself to council and says she wants the museum to be \"a place to belong\" as the city heads toward its 300th anniversary in 2028.",
-          "significance": "highlight",
-          "importance": 3,
-          "youtube_url": "https://www.youtube.com/watch?v=TBLxU7_-HNo"
-        },
-        {
-          "section_title": "Public Comment: Youth Violence Prevention",
-          "start_sec": 3795,
-          "end_sec": 3945,
-          "vimeo_id": "1240030838",
-          "vimeo_url": "https://vimeo.com/1240030838#t=3795s",
-          "summary": "The Clerk reads a letter from the NAACP Fredericksburg branch on the city's youth violence prevention report, which found Black and Hispanic students over-represented in absenteeism, discipline and court-referral data. The branch urges better data collection, wider use of restorative justice, earlier intervention, and more mental health and family support.",
-          "significance": "lowlight",
-          "importance": 5,
-          "youtube_url": "https://www.youtube.com/watch?v=TBLxU7_-HNo"
-        }
-      ],
-      "video_duration_sec": 5898,
-      "video_lobby_only": false
     },
     {
       "date": "2026-09-22",
