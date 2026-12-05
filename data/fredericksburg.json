@@ -2,8 +2,8 @@
   "city": "Fredericksburg",
   "state": "VA",
   "slug": "fredericksburg",
-  "updated": "2026-12-04T11:12:03Z",
-  "updated_local": "2026-12-04 06:12 EST",
+  "updated": "2026-12-05T02:30:05Z",
+  "updated_local": "2026-12-04 21:30 EST",
   "source": "fredericksburgva.gov/AgendaCenter",
   "agenda_center": "https://www.fredericksburgva.gov/AgendaCenter",
   "council": [
@@ -85,6 +85,260 @@
     ]
   },
   "meetings": [
+    {
+      "format": "html",
+      "session_type": "Regular Session",
+      "body": "City Council",
+      "sections": [
+        {
+          "level": 1,
+          "title": "Notice",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Board and Commissions Appreciation Event",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Thursday, December 10, 2026",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "5:30- 7:30 p.m.",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Members of Council will attend this event along with Board and Commission Members",
+          "subitems": []
+        }
+      ],
+      "raw_text": "Agenda - 12/10/2026 City of Fredericksburg, Virginia Hon. Kerry P. Devine, Mayor Hon. Charlie L. Frye, Jr., Vice-Mayor, Ward Four Hon. Jannan W. Holmes, At-Large Hon. Dr. Will B. Mackintosh, At-Large Hon. Matt D. Rowe, Ward One Hon. Joy Y. Crump, Ward Two Hon. Susanna R. Finn, Ward Three City Council Notice FXBG City Center - Visitor Center 601 Caroline Street Fredericksburg, Virginia 22401 Board and Commissions Appreciation Event Thursday, December 10, 2026 5:30- 7:30 p.m. 1. Members of Council will attend this event along with Board and Commission Members",
+      "lines": [
+        "Agenda - 12/10/2026",
+        "City of Fredericksburg, Virginia",
+        "Hon. Kerry P. Devine, Mayor",
+        "Hon. Charlie L. Frye, Jr., Vice-Mayor, Ward Four",
+        "Hon. Jannan W. Holmes, At-Large",
+        "Hon. Dr. Will B. Mackintosh, At-Large",
+        "Hon. Matt D. Rowe, Ward One",
+        "Hon. Joy Y. Crump, Ward Two",
+        "Hon. Susanna R. Finn, Ward Three",
+        "City Council",
+        "Notice",
+        "FXBG City Center - Visitor Center",
+        "601 Caroline Street",
+        "Fredericksburg, Virginia \u00a022401",
+        "Board and Commissions Appreciation Event",
+        "Thursday, December 10, 2026",
+        "5:30- 7:30 p.m.",
+        "1.",
+        "Members of Council will attend this event along with Board and Commission Members"
+      ],
+      "url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Agenda/_12102026-2228?html=true",
+      "date": "2026-12-10",
+      "agenda_id": "2228"
+    },
+    {
+      "format": "html",
+      "session_type": "Regular Session",
+      "body": "Planning Commission",
+      "sections": [
+        {
+          "level": 1,
+          "title": "Call to Order",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Pledge Of Allegiance",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Determination of a Quorum",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Approval of Agenda",
+          "subitems": [
+            {
+              "level": 2,
+              "title": "Agenda",
+              "documents": [
+                "2026-12-09 Agenda.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "title": "Discussion of Potential Policies, Ordinances or Applications",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Declaration of Conflict of Interest and Disclosures of Contact",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "General Public Comment",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Public Hearing",
+          "subitems": [
+            {
+              "level": 2,
+              "title": "Unified Development Ordinance Text Amendment \u2013 UDOTA FY27-03",
+              "documents": [
+                "1 2026-11-30 PC Staff Memo.pdf",
+                "2 2026-10-30 Draft Marijuana Ordinance.pdf",
+                "3 Cannabis Item 4-14 4C.pdf"
+              ]
+            },
+            {
+              "level": 2,
+              "title": "Unified Development Ordinance Text Amendment \u2013 UDOTA FY27-04",
+              "documents": [
+                "1 2026-11-30 PC Staff Memo - Housing - Copy.pdf",
+                "2 2026-11-17 Draft Ordinance for Affordable Housing.pdf",
+                "3 SB 388.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "title": "Other Business",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Approval Of Minutes",
+          "subitems": [
+            {
+              "level": 2,
+              "title": "October 28, 2026, Planning Commission Regular Meeting Minutes Draft",
+              "documents": [
+                "2026-10-28 Draft PC Minutes Regular Meeting.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "title": "Planning Commissioner Items",
+          "subitems": [
+            {
+              "level": 2,
+              "title": "Chairman Comments",
+              "documents": []
+            },
+            {
+              "level": 2,
+              "title": "Commissioner Comments",
+              "documents": []
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "title": "Planning Director Items",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Adjournment",
+          "subitems": []
+        }
+      ],
+      "raw_text": "Agenda - 12/09/2026 PLANNING COMMISSION AGENDA December 9, 2026 6:30 P.M. PLANNING COMMISSION MEETINGS CAN BE VIEWED ON THE FREDERICKSBURG GOVERNMENT ACCESS CHANNEL ON COX CHANNEL 84 AND VERIZON CHANNEL 42 and www.regionalwebtv.com/fredpc . 1. Call to Order 2. Pledge Of Allegiance 3. Determination of a Quorum 4. Approval of Agenda 4.A. Agenda Documents: 2026-12-09 Agenda.pdf 5. Discussion of Potential Policies, Ordinances or Applications 6. Declaration of Conflict of Interest and Disclosures of Contact 7. General Public Comment A general public comment period is provided at each regular meeting for comments by citizens regarding any matter related to Commission business that is not listed on the agenda for Public Hearing. The Chair will request that speakers state their name, address and zip code; observe the five-minute time limit; and yield the floor when the Clerk indicates that their time has expired. No dialogue between speakers will be permitted. Citizens who wish to make general public comments without attending the meeting will be able to send their comments in writing by (1) delivering to the Community Planning and Building office located at 601 Caroline Street - 4th Floor, (2) U.S. Mail at 601 Caroline Street, Suite 400, Fredericksburg, VA 22401, or (3) email to [email protected] . Comments must be received by 2:30 p.m. the day of the meeting. In written public comments, the writer must identify themselves by name, address, and zip code. Such comments will be forwarded to the Planning Commission and will be available for public inspection upon request. Public comments submitted during the meeting or through the Facebook Live streaming video, will not be considered part of the official public comments of the meeting. 8. Public Hearing Any person may speak at a public hearing for up to five minutes. An applicant in a land use case may give an opening presentation of the case for up to 15 minutes, regardless of the number of speakers the applicant chooses to give the presentation, and may give a response after all citizens have spoken, for up to five minutes, regardless of the number of speakers the applicant chooses to give the response. The Chairman may suspend these rules in order to adapt them to any special situation. Any written comments submitted on a hearing item must include the name, address, and zip code, of the commenter, and shall be submitted by (1) email to [email protected] , (2) U.S. Mail addressed to: 601 Caroline Street, Suite 400, Fredericksburg, VA 22401, or (3) delivered to the Community Planning and Building office located at 601 Caroline Street - 4th Floor by 2:30 PM the day of the meeting. Any written comments received will be forwarded to the Planning Commission and will be available for public inspection upon request. Public comments submitted during the meeting or through the Facebook Live streaming video will not be considered part of the official public comments of the meeting. Persons requiring accommodations to facilitate participation at the public hearing or have questions are encouraged to call Planning Services at 540-372-1179 (5 days prior for accommodations). 8.A. Unified Development Ordinance Text Amendment \u2013 UDOTA FY27-03 The City proposes to amend City Code, Chapter 72 (Unified Development Ordinance) at \u00a7 72-40.2, Use Table; \u00a7 72-41, Principal Use Standards; \u00a7 72-53, Parking, and \u00a7 72-84, Definitions, to permit a retail cannabis marketplace in accordance with amendments of the Code of Virginia. The UDOTA would include retail marijuana sales and other associated marijuana uses including cultivation, transportation, processing, and testing. Documents: 1 2026-11-30 PC Staff Memo.pdf 2 2026-10-30 Draft Marijuana Ordinance.pdf 3 Cannabis Item 4-14 4C.pdf 8.B. Unified Development Ordinance Text Amendment \u2013 UDOTA FY27-04 The City proposes to amend City Code, Chapter 72 (Unified Development Ordinance) at \u00a7 72-13.1, \u201cGeneral Applicability\u201d, to update local zoning provisions consistent with amendments of the Code of Virginia \u00a7 15.2-2288.9 for affordable housing projects by religious organizations and other nonprofit tax-exempt properties. Documents: 1 2026-11-30 PC Staff Memo - Housing - Copy.pdf 2 2026-11-17 Draft Ordinance for Affordable Housing.pdf 3 SB 388.pdf 9. Other Business 10. Approval Of Minutes 10.A. October 28, 2026, Planning Commission Regular Meeting Minutes Draft Documents: 2026-10-28 Draft PC Minutes Regular Meeting.pdf 11. Planning Commissioner Items 11.A. Chairman Comments 11.B. Commissioner Comments 12. Planning Director Items 13. Adjournment The next Planning Commission Regular Meeting is scheduled for Wednesday, January 13, 2026, at 6:30 p.m. PLANNING COMMISSION MEETINGS CAN BE VIEWED ON THE FREDERICKSBURG GOVERNMENT ACCESS CHANNEL ON COX CHANNEL 84 AND VERIZON CHANNEL 42 and www.regionalwebtv.com/fredpc .",
+      "lines": [
+        "Agenda - 12/09/2026",
+        "PLANNING COMMISSION",
+        "AGENDA",
+        "December 9, 2026",
+        "6:30 P.M.",
+        "PLANNING COMMISSION MEETINGS CAN BE VIEWED ON THE FREDERICKSBURG GOVERNMENT ACCESS CHANNEL ON COX CHANNEL 84 AND VERIZON CHANNEL 42 and",
+        "www.regionalwebtv.com/fredpc",
+        ".",
+        "1.",
+        "Call to Order",
+        "2.",
+        "Pledge Of Allegiance",
+        "3.",
+        "Determination of a Quorum",
+        "4.",
+        "Approval of Agenda",
+        "4.A.",
+        "Agenda",
+        "Documents:",
+        "2026-12-09 Agenda.pdf",
+        "5.",
+        "Discussion of Potential Policies, Ordinances or Applications",
+        "6.",
+        "Declaration of Conflict of Interest and Disclosures of Contact",
+        "7.",
+        "General Public Comment",
+        "A general public comment period is provided at each regular meeting for comments by citizens regarding any matter related to Commission business that is not listed on the agenda for Public Hearing. \u00a0The Chair will request that speakers state their name, address and zip code; observe the five-minute time limit; and yield the floor when the Clerk indicates that their time has expired. \u00a0No dialogue between speakers will be permitted.",
+        "Citizens who wish to make general public comments without attending the meeting will be able to send their comments in writing by (1) delivering to the Community Planning and Building office located at 601 Caroline Street - 4th Floor, (2) U.S. Mail at 601 Caroline Street, Suite 400, Fredericksburg, VA 22401, or (3) email to",
+        "[email\u00a0protected]",
+        ". Comments must be received by 2:30 p.m. the day of the meeting. In written public comments, the writer must identify themselves by name, address, and zip code. Such comments will be forwarded to the Planning Commission and will be available for public inspection upon request. Public comments submitted during the meeting or through the Facebook Live streaming video, will not be considered part of the official public comments of the meeting.",
+        "8.",
+        "Public Hearing",
+        "Any person may speak at a public hearing for up to five minutes. \u00a0An applicant in a land use case may give an opening presentation of the case for up to 15 minutes, regardless of the number of speakers the applicant chooses to give the presentation, and may give a response after all citizens have spoken, for up to five minutes, regardless of the number of speakers the applicant chooses to give the response. The Chairman may suspend these rules in order to adapt them to any special situation.",
+        "Any written comments submitted on a hearing item must include the name, address, and zip code, of the commenter, and shall be submitted by (1) email to",
+        "[email\u00a0protected]",
+        ", (2) U.S. Mail addressed to: 601 Caroline Street, Suite 400, Fredericksburg, VA 22401, or (3) delivered to the Community Planning and Building office located at 601 Caroline Street - 4th Floor by 2:30 PM the day of the meeting. Any written comments received will be forwarded to the Planning Commission and will be available for public inspection upon request. Public comments submitted during the meeting or through the Facebook Live streaming video will not be considered part of the official public comments of the meeting.",
+        "Persons requiring accommodations to facilitate participation at the public hearing or have questions are encouraged to call Planning Services at 540-372-1179 (5 days prior for accommodations).",
+        "8.A.",
+        "Unified Development Ordinance Text Amendment \u2013 UDOTA FY27-03",
+        "The City proposes to amend City Code, Chapter 72 (Unified Development Ordinance) at \u00a7 72-40.2, Use Table; \u00a7 72-41, Principal Use Standards; \u00a7 72-53, Parking, and \u00a7 72-84, Definitions, to permit a retail cannabis marketplace in accordance with amendments of the Code of Virginia. The UDOTA would include retail marijuana sales and other associated marijuana uses including cultivation, transportation, processing, and testing.",
+        "Documents:",
+        "1 2026-11-30 PC Staff Memo.pdf",
+        "2 2026-10-30 Draft Marijuana Ordinance.pdf",
+        "3 Cannabis Item 4-14 4C.pdf",
+        "8.B.",
+        "Unified Development Ordinance Text Amendment \u2013 UDOTA FY27-04",
+        "The City proposes to amend City Code, Chapter 72 (Unified Development Ordinance) at \u00a7 72-13.1, \u201cGeneral Applicability\u201d, to update local zoning provisions consistent with amendments of the Code of Virginia \u00a7 15.2-2288.9 for affordable housing projects by religious organizations and other nonprofit tax-exempt properties.",
+        "Documents:",
+        "1 2026-11-30 PC Staff Memo - Housing - Copy.pdf",
+        "2 2026-11-17 Draft Ordinance for Affordable Housing.pdf",
+        "3 SB 388.pdf",
+        "9.",
+        "Other Business",
+        "10.",
+        "Approval Of Minutes",
+        "10.A.",
+        "October 28, 2026, Planning Commission Regular Meeting Minutes Draft",
+        "Documents:",
+        "2026-10-28 Draft PC Minutes Regular Meeting.pdf",
+        "11.",
+        "Planning Commissioner Items",
+        "11.A.",
+        "Chairman Comments",
+        "11.B.",
+        "Commissioner Comments",
+        "12.",
+        "Planning Director Items",
+        "13.",
+        "Adjournment",
+        "The next Planning Commission Regular Meeting is scheduled for Wednesday, January 13, 2026, at 6:30 p.m.",
+        "PLANNING COMMISSION MEETINGS CAN BE VIEWED ON THE FREDERICKSBURG GOVERNMENT ACCESS CHANNEL ON COX CHANNEL 84 AND VERIZON CHANNEL 42 and",
+        "www.regionalwebtv.com/fredpc",
+        "."
+      ],
+      "url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Agenda/_12092026-2225?html=true",
+      "date": "2026-12-09",
+      "agenda_id": "2225"
+    },
     {
       "format": "html",
       "time": "4:00 pm",
@@ -1371,385 +1625,6 @@
       "date": "2026-11-09",
       "agenda_id": "2222",
       "body": "Architectural Review Board"
-    },
-    {
-      "format": "pdf",
-      "sections": [
-        {
-          "level": 1,
-          "title": "Call to Order \u2013 Chair Schatz",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Determination of Quorum",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Approval of the Agenda",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Public Comments",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "The Rappahannock Valley Garden Club Grant Presentation - Karli Murray, Tour Chair",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Approval of Minutes",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Treasurer\u2019s Report",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Old Business",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "New Business",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Committee & Liaison Reports",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Staff Report",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Chair\u2019s Report",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Board Member Comments",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Closed Session \u2013 the Economic Development Authority of the City of Fredericksburg, Virginia",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Adjournment \u2013 Next Meeting, December 14, 2026",
-          "subitems": [
-            {
-              "level": 2,
-              "title": "The Fredericksburg Free Press: Audience and Reach",
-              "documents": []
-            }
-          ]
-        }
-      ],
-      "raw_text": "601 Caroline Street, Suite 303 (540) 372-1216 Fredericksburg, VA 22401 (540) 372-6587 Fax Monday, November 9, 2026 8:30 a.m. \u25cf EDA Regular Meeting FXBG City Center, First Floor Visitor Center Conference Room 601 Caroline St. Fredericksburg, VA 22401 1. Call to Order \u2013 Chair Schatz 2. Determination of Quorum 3. Approval of the Agenda 4. Public Comments 5. The Rappahannock Valley Garden Club Grant Presentation - Karli Murray, Tour Chair 6. Approval of Minutes Regular Meeting Minutes of October 5, 2026 7. Treasurer\u2019s Report a. EDA Budget Update September 2026 b. Authorization of Additional Signatories for the EDA Operating Account \u2013 David Fraser & Eugeniy Mikityuk c. Consideration of Approval of an EDA Debit Card for Josh Summits, Director of Economic Development & Tourism 8. Old Business 9. New Business a. Grant Funding Requests \u2013 Review and Consideration \u2013 Amy Peregoy b. Sports Tourism Sponsorship Opportunity \u2013 Fred City Soccer Club \u2013 Josh Summits c. Fredericksburg Free Press Marketing and Promotion Proposal \u2013 Josh Summits d. Discussion of Part-Time Contract Employee \u2013 Amy Peregoy 10. Committee & Liaison Reports a. City Relations Committee \u2013 Meredith Schatz & Curry Roberts b. InvestFXBG Loan Committee \u2013 Anita Crossfield & Evan Sullivan c. Parking Improvement \u2013 Kevin Hughes & Eugeniy Mikityuk d. Strategic Investments \u2013 Evan Sullivan & Curry Roberts e. Workforce Development \u2013 Meredith Schatz & Curry Roberts f. Tourism \u2013 Eugeniy Mikityuk & David Fraser g. Main Street \u2013 David Fraser & Evan Sullivan h. Marketing & Promotions \u2013 Eugeniy Mikityuk & David Fraser i. Business Relations \u2013 Meredith Schatz & Anita Crossfield NOTE: THIS IS A TENTATIVE AGENDA AND SUBJECT TO ADJUSTMENTS PRIOR TO NOVEMBER 9, 2026. ANY CITIZEN THAT WANTS TO RECEIVE AN ELECTRONIC AGENDA MAY SIGN UP WITH THE REQUEST TO RECEIVE ECONOMIC DEVELOPMENT AUTHORITY AGENDAS FORM. Page 2 of 2 EDA Agenda \u2013 November 9, 2026 11. Staff Report 12. Chair\u2019s Report 13. Board Member Comments 14. Closed Session \u2013 the Economic Development Authority of the City of Fredericksburg, Virginia convene a closed meeting pursuant to Virginia Code 2.2-3711(A)(8) for the purpose of consultation with legal counsel employed or retained by a public body regarding specific legal matters requiring the provision of legal advice by such counsel, specifically to discuss legal advice concerning the proposed restructuring of an existing loan made by the public body, including the borrower's request to subordinate the public body's security interest in the collateral securing said loan. 15. Adjournment \u2013 Next Meeting, December 14, 2026 NOTE: THIS IS A TENTATIVE AGENDA AND SUBJECT TO ADJUSTMENTS PRIOR TO NOVEMBER 9, 2026. ANY CITIZEN THAT WANTS TO RECEIVE AN ELECTRONIC AGENDA MAY SIGN UP WITH THE REQUEST TO RECEIVE ECONOMIC DEVELOPMENT AUTHORITY AGENDAS FORM. 601 Caroline Street, Suite 303 (540) 372-1216 Fredericksburg, VA 22401 (540) 372-6587 Fax ECONOMIC DEVELOPMENT AUTHORITY (EDA) MINUTES Monday, October 5 , 2026 8:31 a.m. \u25cf Regular Meeting & Retreat FXBG City Center, First Floor Visitor Center Exhibit Room 601 Caroline St. Fredericksburg, VA 22401 The Economic Development Authority of the City of Fredericksburg, Virginia met in regular session and retreat on Monday, October 5, 2026, at 8:31 a.m. at the FXBG City Center, Visitor Center Exhibit Room, 601 Caroline St., Fredericksburg, VA 22401. EDA MEMBERS PRESENT. Meredith Schatz, Chair presiding. Anita Crossfield, Kevin Hughes (left at 9:46 a.m.), Eugeniy Mikityuk (left at 12:18 p.m.), Evan Sullivan, Curry Roberts, and David Fraser. ABSENT. None. ALSO PRESENT. Fredericksburg City Football Club, Brett Pierce; EDA Assistant, Jordan Seurattan; EDA Counsel, Jackson Key; Department of Economic Development and Tourism: Josh Summits, Director; Amy Peregoy, Economic Development Manager. DETERMINATION OF QUORUM. Eugeniy Mikityuk. APPROVAL OF AGENDA. MOTION by Kevin Hughes seconded by Curry Roberts, to approve the agenda: Ayes (7); Nays (0). PUBLIC COMMENTS. APPROVAL OF MINUTES. MOTION by Anita Crossfield seconded by Evan Sullivan for the regular meeting minutes from September 14, 2026 were approved: Ayes (7); Nays (0). TREASURER'S REPORT. Mr. Hughes reported that all financials are up to date and loan payments have been paid on time. OLD BUSINESS. None. NEW BUSINESS. None. COMMITTEE & LIAISON REPORTS. a. City Relations Committee \u2013 None. b. InvestFXBG Loan Committee \u2013 Mr. Sullivan reported that all loan payments are up to date and there are no loans in underwriting. c. Parking Improvements \u2013 None. d. Strategic Investments \u2013 None. e. Workforce Development \u2013 None. f. Tourism \u2013 None. g. Main Street \u2013 None. h. Marketing and Promotions \u2013 None. i. Business Relations \u2013 None. STAFF REPORT. Mr. Summits \u2013 The Department of Economic Development and Tourism (EDT) had a successful Fall Breakfast on Friday, October 2, 2026, with about 60 people in attendance. Ms. Peregoy - FXBG Local Loop event this past month with 16 local businesses in attendance. Lastly, M...[truncated]",
-      "session_type": "Regular Session",
-      "lines": [
-        "601 Caroline Street, Suite 303                                                         (540) 372-1216",
-        "Fredericksburg, VA 22401                                                               (540) 372-6587 Fax",
-        "Monday, November 9, 2026",
-        "8:30 a.m. \u25cf EDA Regular Meeting",
-        "FXBG City Center, First Floor",
-        "Visitor Center Conference Room",
-        "601 Caroline St.",
-        "Fredericksburg, VA 22401",
-        "1. Call to Order \u2013 Chair Schatz",
-        "2. Determination of Quorum",
-        "3. Approval of the Agenda",
-        "4. Public Comments",
-        "5. The Rappahannock Valley Garden Club Grant Presentation - Karli Murray, Tour Chair",
-        "6. Approval of Minutes",
-        "Regular Meeting Minutes of October 5, 2026",
-        "7. Treasurer\u2019s Report",
-        "a. EDA Budget Update September 2026",
-        "b. Authorization of Additional Signatories for the EDA Operating Account \u2013 David Fraser",
-        "& Eugeniy Mikityuk",
-        "c. Consideration of Approval of an EDA Debit Card for Josh Summits, Director of",
-        "Economic Development & Tourism",
-        "8. Old Business",
-        "9. New Business",
-        "a. Grant Funding Requests \u2013 Review and Consideration \u2013 Amy Peregoy",
-        "b. Sports Tourism Sponsorship Opportunity \u2013 Fred City Soccer Club \u2013 Josh Summits",
-        "c. Fredericksburg Free Press Marketing and Promotion Proposal \u2013 Josh Summits",
-        "d. Discussion of Part-Time Contract Employee \u2013 Amy Peregoy",
-        "10. Committee & Liaison Reports",
-        "a. City Relations Committee \u2013 Meredith Schatz & Curry Roberts",
-        "b. InvestFXBG Loan Committee \u2013 Anita Crossfield & Evan Sullivan",
-        "c. Parking Improvement \u2013 Kevin Hughes & Eugeniy Mikityuk",
-        "d. Strategic Investments \u2013 Evan Sullivan & Curry Roberts",
-        "e. Workforce Development \u2013 Meredith Schatz & Curry Roberts",
-        "f. Tourism \u2013 Eugeniy Mikityuk & David Fraser",
-        "g. Main Street \u2013 David Fraser & Evan Sullivan",
-        "h. Marketing & Promotions \u2013 Eugeniy Mikityuk & David Fraser",
-        "i. Business Relations \u2013 Meredith Schatz & Anita Crossfield",
-        "NOTE: THIS IS A TENTATIVE AGENDA AND SUBJECT TO ADJUSTMENTS PRIOR TO NOVEMBER 9, 2026. ANY CITIZEN THAT WANTS TO",
-        "RECEIVE AN ELECTRONIC AGENDA MAY SIGN UP WITH THE REQUEST TO RECEIVE ECONOMIC DEVELOPMENT AUTHORITY",
-        "AGENDAS FORM.",
-        "Page 2 of 2",
-        "EDA Agenda \u2013 November 9, 2026",
-        "11. Staff Report",
-        "12. Chair\u2019s Report",
-        "13. Board Member Comments",
-        "14. Closed Session \u2013 the Economic Development Authority of the City of Fredericksburg, Virginia",
-        "convene a closed meeting pursuant to Virginia Code 2.2-3711(A)(8) for the purpose of consultation",
-        "with legal counsel employed or retained by a public body regarding specific legal matters requiring",
-        "the provision of legal advice by such counsel, specifically to discuss legal advice concerning the",
-        "proposed restructuring of an existing loan made by the public body, including the borrower's",
-        "request to subordinate the public body's security interest in the collateral securing said loan.",
-        "15. Adjournment \u2013 Next Meeting, December 14, 2026",
-        "NOTE: THIS IS A TENTATIVE AGENDA AND SUBJECT TO ADJUSTMENTS PRIOR TO NOVEMBER 9, 2026. ANY CITIZEN THAT WANTS TO",
-        "RECEIVE AN ELECTRONIC AGENDA MAY SIGN UP WITH THE REQUEST TO RECEIVE ECONOMIC DEVELOPMENT AUTHORITY",
-        "AGENDAS FORM.",
-        "601 Caroline Street, Suite 303                                                           (540) 372-1216",
-        "Fredericksburg, VA 22401                                                                 (540) 372-6587 Fax",
-        "ECONOMIC DEVELOPMENT AUTHORITY (EDA) MINUTES",
-        "Monday, October 5 , 2026",
-        "8:31 a.m. \u25cf Regular Meeting & Retreat",
-        "FXBG City Center, First Floor",
-        "Visitor Center Exhibit Room",
-        "601 Caroline St.",
-        "Fredericksburg, VA 22401",
-        "The Economic Development Authority of the City of Fredericksburg, Virginia met in regular session and retreat on",
-        "Monday, October 5, 2026, at 8:31 a.m. at the FXBG City Center, Visitor Center Exhibit Room, 601 Caroline St.,",
-        "Fredericksburg, VA 22401.",
-        "EDA MEMBERS PRESENT. Meredith Schatz, Chair presiding. Anita Crossfield, Kevin Hughes (left at 9:46",
-        "a.m.), Eugeniy Mikityuk (left at 12:18 p.m.), Evan Sullivan, Curry Roberts, and David Fraser.",
-        "ABSENT. None.",
-        "ALSO PRESENT. Fredericksburg City Football Club, Brett Pierce; EDA Assistant, Jordan Seurattan; EDA",
-        "Counsel, Jackson Key; Department of Economic Development and Tourism: Josh Summits, Director; Amy",
-        "Peregoy, Economic Development Manager.",
-        "DETERMINATION OF QUORUM. Eugeniy Mikityuk.",
-        "APPROVAL OF AGENDA.",
-        "MOTION by Kevin Hughes seconded by Curry Roberts, to approve the agenda: Ayes (7); Nays (0).",
-        "PUBLIC COMMENTS.",
-        "APPROVAL OF MINUTES.",
-        "MOTION by Anita Crossfield seconded by Evan Sullivan for the regular meeting minutes from September",
-        "14, 2026 were approved: Ayes (7); Nays (0).",
-        "TREASURER'S REPORT. Mr. Hughes reported that all financials are up to date and loan payments have been",
-        "paid on time.",
-        "OLD BUSINESS. None.",
-        "NEW BUSINESS. None.",
-        "COMMITTEE & LIAISON REPORTS.",
-        "a. City Relations Committee \u2013 None.",
-        "b. InvestFXBG Loan Committee \u2013 Mr. Sullivan reported that all loan payments are up to date and there are",
-        "no loans in underwriting.",
-        "c. Parking Improvements \u2013 None.",
-        "d. Strategic Investments \u2013 None.",
-        "e. Workforce Development \u2013 None.",
-        "f. Tourism \u2013 None.",
-        "g. Main Street \u2013 None.",
-        "h. Marketing and Promotions \u2013 None.",
-        "i. Business Relations \u2013 None.",
-        "STAFF REPORT.",
-        "Mr. Summits \u2013 The Department of Economic Development and Tourism (EDT) had a successful Fall Breakfast on",
-        "Friday, October 2, 2026, with about 60 people in attendance.",
-        "Ms. Peregoy - FXBG Local Loop event this past month with 16 local businesses in attendance. Lastly, Ms. Peregoy",
-        "reminded members that EDT will be hosting the next installment of The Business Pour on October 19th, which will",
-        "be a Mocktail Networking Social aimed at connecting UMW students with local businesses looking to hire.",
-        "CHAIR\u2019S REPORT. None.",
-        "MEMBER COMMENTS.",
-        "Vice Chair, Ms. Crossfield \u2013 None.",
-        "Treasurer, Mr. Hughes \u2013 None.",
-        "Secretary, Mr. Mikityuk \u2013 None",
-        "Mr. Sullivan \u2013 None.",
-        "Mr. Fraser \u2013 None.",
-        "Mr. Roberts \u2013 None.",
-        "CLOSED SESSION.",
-        "Mr. Mikityuk moved for adoption of Resolution 26-10, the Economic Development Authority of the City of",
-        "Fredericksburg, Virginia convene a closed meeting pursuant to Virginia Code 2.2-3711(A)(3) for the discussion or",
-        "consideration of the investment of public funds where competition or bargaining is involved, where, if made public",
-        "initially, the financial interest of the governmental unit would be adversely affected, specifically to negotiate a",
-        "sponsorship proposal with a local amateur sports franchise for an upcoming season.",
-        "MOTION by Eugeniy Mikityuk, seconded by Kevin Hughes to enter into Closed Session: Ayes (7); Nays (0).",
-        "Where upon the members went into closed session.",
-        "Upon coming out of closed session.",
-        "MOTION by Eugeniy Mikityuk, seconded by Curry Roberts to exit Closed Session: Ayes (7); Nays (0).",
-        "CLOSED SESSION.",
-        "Mr. Mikityuk moved for adoption of Resolution 26-12, the Economic Development Authority of the City of",
-        "Fredericksburg, Virginia convene a closed meeting pursuant to Virginia Code 2.2-3711(A)(3) for the purpose of",
-        "consultation with legal counsel employed or retained by a public body regarding specific legal matters requiring",
-        "the provision of legal advice by such counsel, specifically to discuss legal advice concerning the proposed",
-        "restructuring of an existing loan made by the public body, including the borrower's request to subordinate the public",
-        "body's security interest in the collateral securing said loan.",
-        "MOTION by Eugeniy Mikityuk, seconded by Curry Roberts to enter into Closed Session: Ayes (7); Nays (0).",
-        "Where upon the members went into closed session.",
-        "Upon coming out of closed session.",
-        "MOTION by Eugeniy Mikityuk, seconded by Anita Crossfield to exit Closed Session: Ayes (7); Nays (0).",
-        "ANNUAL RETREAT DISCUSSION.",
-        "During the annual retreat portion of the meeting, EDA members centered their discussion around five strategic",
-        "themes: business climate, marketing/tourism, public perception, retail/workforce support, and future redevelopment.",
-        "A central goal of the retreat was to move away from purely ideation-based discussions toward a methodical, project-",
-        "oriented planning process. To ensure accountability, the chair assigned specific board members as \"sponsors\" to lead",
-        "each initiative, with all action items categorized by 30, 60, and 90 day execution windows to ensure measurable",
-        "progress over the next year.",
-        "In the area of business climate, the board identified the need to analyze the current Business, Professional, and",
-        "Occupational License (BPOL) tax structure. Members requested a revenue breakdown by tier to evaluate how these",
-        "taxes affect the attraction of professional services and defense contractors, with an intent to approach City Council",
-        "with evidence-based solutions rather than just feedback during future City Relations meetings. Regarding Marketing",
-        "and Tourism, the members proposed a new, EDA-specific social media presence focused on \"living and working\" in",
-        "Fredericksburg, distinguishing it from existing tourism-focused outlets, and discussed potential influencer-led",
-        "campaigns. EDA members expressed a strong interest in ensuring these efforts are tied to clear return-on-investment",
-        "metrics and requested legal diligence to confirm the EDA's authority to contract with third-party media entities.",
-        "The discussions on Retail and Workforce highlighted a desire to provide better educational resources for local",
-        "business owners, including training on point-of-sale systems and expanding access to small business development",
-        "programs. The board also addressed the local talent pipeline, specifically exploring how to better connect city",
-        "students with regional Career and Technical Education opportunities, such as the trade skills required by the data",
-        "center sector. Lastly, regarding site redevelopment, the board discussed strategies for underutilized properties and",
-        "corridors, focusing on \"corridor-based\" site classification and evaluating how to better navigate the Architectural",
-        "Review Board process to support property improvements. Chair Schatz concluded the retreat by committing to re-",
-        "envision the board\u2019s committee structure to better align with these specific initiatives, moving toward an outcome-",
-        "focused model for future meetings.",
-        "ADJOURNMENT. There being no further business to come before the Economic Development Authority at this",
-        "time, Chair Schatz declared the meeting officially adjourned at 1:14 p.m.",
-        "________________________________",
-        "Eugeniy Mikityuk, Secretary",
-        "601 Caroline Street, Suite 303                                              (540) 372-1216",
-        "Fredericksburg, VA 22401                                                    (540) 372-6587 Fax",
-        "RESOLUTION 26-10",
-        "ECONOMIC DEVELOPMENT AUTHORITY",
-        "OF THE CITY OF FREDERICKSBURG, VIRGINIA",
-        "Proposed by: Mikityuk",
-        "Seconded by: Hughes",
-        "RE:    RESOLUTION FOR ECONOMIC DEVELOPMENT AUTHORITY TO HOLD",
-        "CLOSED MEETING UNDER THE VIRGINIA FREEDOM OF INFORMATION",
-        "ACT FOR THE DISCUSSION OR CONSIDERATION OF THE INVESTMENT",
-        "OF PUBLIC FUNDS.",
-        "WHEREAS, the Virginia Freedom of Information Act authorizes public bodies",
-        "to hold closed meetings for certain limited purposes.",
-        "NOW THEREFORE, BE IT RESOLVED that the Economic Development",
-        "Authority of the City of Fredericksburg, Virginia convene a closed meeting pursuant to Virginia",
-        "Code 2.2-3711(A)(6) for the discussion or consideration of the investment of public funds where",
-        "competition or bargaining is involved, where, if made public initially, the financial interest of",
-        "the governmental unit would be adversely affected, specifically to negotiate a sponsorship",
-        "proposal with a local amateur sports franchise for an upcoming season.",
-        "DATE OF ADOPTION: OCTOBER 5, 2026                        VOTE: AYES: 7 NAYS: 0",
-        "CERTIFICATION:",
-        "***************",
-        "Secretary\u2019s Certificate",
-        "I, the undersigned, certify that I am the Secretary of the Economic Development Authority of the",
-        "City of Fredericksburg, Virginia, and that the foregoing is a true copy of Resolution No. 26-",
-        "10 duly adopted at a meeting of the Economic Development Authority meeting held October 5,",
-        "2026, at which a quorum was present and voted.",
-        "Given under my hand and the official seal of the Economic Development Authority of the",
-        "City of Fredericksburg, Virginia.",
-        "Date: _______________          ___________________________________",
-        "Secretary, Economic Development Authority",
-        "of the City of Fredericksburg, Virginia",
-        "601 Caroline Street, Suite 303                                            (540) 372-1216",
-        "Fredericksburg, VA 22401                                                  (540) 372-6587 Fax",
-        "RESOLUTION 26-11",
-        "CERTIFICATION OF CLOSED ECONOMIC DEVELOPMENT AUTHORITY OF THE",
-        "CITY OF FREDERICKSBURG, VIRGINIA MEETING",
-        "Proposed by: Mikityuk",
-        "Seconded by: Roberts",
-        "IT IS HEREBY RESOLVED by the Economic Development Authority of the City of",
-        "Fredericksburg, Virginia, as follows:",
-        "WHEREAS, the Authority has this date convened a closed meeting under Virginia Code"
-      ],
-      "url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Agenda/_11092026-2223?html=true",
-      "date": "2026-11-09",
-      "agenda_id": "2223",
-      "body": "Economic Development Authority"
-    },
-    {
-      "format": "pdf",
-      "sections": [
-        {
-          "level": 1,
-          "title": "Call to Order",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Electoral Board Completion of Duties",
-          "subitems": [
-            {
-              "level": 2,
-              "title": "Canvass of Election Results from all precincts reported Election",
-              "documents": []
-            },
-            {
-              "level": 2,
-              "title": "Provisional Canvass",
-              "documents": []
-            },
-            {
-              "level": 2,
-              "title": "Electoral Board will vote to accept or deny provisionals",
-              "documents": []
-            },
-            {
-              "level": 2,
-              "title": "Canvass of Post Election Results",
-              "documents": []
-            }
-          ]
-        },
-        {
-          "level": 1,
-          "title": "Signing of Abstract",
-          "subitems": []
-        },
-        {
-          "level": 1,
-          "title": "Adjournment",
-          "subitems": []
-        }
-      ],
-      "raw_text": "AGENDA Electoral Board Meeting November 4th, 2026, 10 AM Office of Voter Registration and Elections Fredericksburg City Center Purpose: to administer duties related to the November 3rd General and Special Election A. Call to Order B. Electoral Board Completion of Duties a. Canvass of Election Results from all precincts reported Election Night b. Provisional Canvass i. Electoral Board will vote to accept or deny provisionals c. Canvass of Post Election Results C. Signing of Abstract D. Adjournment November 10, 2026, 10:00 AM Provisional Canvass All meetings occur in the Office of the General Registrar located at 601 Caroline Street 5th Floor Fredericksburg VA 22401. Once convened, the Electoral Board will remain in session, and will recess from time-to-time, for a date and time certain, to complete the requirements of the election and to properly conduct and conclude other business required by the Code of the Commonwealth or the State Department of Elections, in finalizing the election, the fiscal year, and any old or unfinished business from this and prior meetings. Portions of this meeting \u2013 beginning November 3rd, 2026, until their final adjournment \u2013 may include Closed Sessions as allowed by VFOIA \u00a72.2-3711(A)(1, 7 & 8) and/or \u00a724.2- 653. 601 Caroline Street Suite 500 Fredericksburg, VA 22401 Email: vote@vote.fredericksburgva.gov Web: www.fredericksburgVA.gov/Vote Telephone: 540-372-1030 Fax: 540-373-8381",
-      "session_type": "Regular Session",
-      "body": "Electoral Board",
-      "time": "10:00 AM",
-      "lines": [
-        "AGENDA",
-        "Electoral Board Meeting",
-        "November 4th, 2026, 10 AM",
-        "Office of Voter Registration and Elections",
-        "Fredericksburg City Center",
-        "Purpose: to administer duties related to the November 3rd General and",
-        "Special Election",
-        "A. Call to Order",
-        "B. Electoral Board Completion of Duties",
-        "a. Canvass of Election Results from all precincts reported Election",
-        "Night",
-        "b. Provisional Canvass",
-        "i. Electoral Board will vote to accept or deny provisionals",
-        "c. Canvass of Post Election Results",
-        "C. Signing of Abstract",
-        "D. Adjournment",
-        "November 10, 2026, 10:00 AM Provisional Canvass",
-        "All meetings occur in the Office of the General Registrar located at 601",
-        "Caroline Street 5th Floor Fredericksburg VA 22401.",
-        "Once convened, the Electoral Board will remain in session, and will recess from time-to-time, for a",
-        "date and time certain, to complete the requirements of the election and to properly conduct and",
-        "conclude other business required by the Code of the Commonwealth or the State Department of",
-        "Elections, in finalizing the election, the fiscal year, and any old or unfinished business from this and",
-        "prior meetings. Portions of this meeting \u2013 beginning November 3rd, 2026, until their final",
-        "adjournment \u2013 may include Closed Sessions as allowed by VFOIA \u00a72.2-3711(A)(1, 7 & 8) and/or",
-        "\u00a724.2- 653.",
-        "601 Caroline Street Suite 500 Fredericksburg, VA 22401",
-        "Email: vote@vote.fredericksburgva.gov",
-        "Web: www.fredericksburgVA.gov/Vote",
-        "Telephone: 540-372-1030          Fax: 540-373-8381"
-      ],
-      "url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Agenda/_11042026-2219?html=true",
-      "date": "2026-11-04",
-      "agenda_id": "2219"
     },
     {
       "date": "2026-09-22",
