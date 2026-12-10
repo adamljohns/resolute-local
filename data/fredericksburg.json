@@ -1028,7 +1028,59 @@
       ],
       "url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Agenda/_11102026-2220?html=true",
       "date": "2026-11-10",
-      "agenda_id": "2220"
+      "agenda_id": "2220",
+      "youtube_url": "https://www.youtube.com/watch?v=hI6JItSaAb8",
+      "short_url": "https://www.youtube.com/watch?v=rhkvpPkUUl8",
+      "vimeo_id": "1245686771",
+      "vimeo_event_url": "https://vimeo.com/event/898581",
+      "video_clips": [
+        {
+          "section_title": "Water/Sewer Revenue Bond Issuance",
+          "start_sec": 9220,
+          "end_sec": 9369,
+          "vimeo_id": "1245686771",
+          "vimeo_url": "https://vimeo.com/1245686771#t=9219s",
+          "summary": "Staff presents the issuance of a $60 million revenue bond for water and sewer infrastructure. The presentation highlights a favorable interest rate of 3.35% and explains that interest-only payments will be made until project completion in fiscal year 2030, impacting long-term utility costs.",
+          "significance": "highlight",
+          "importance": 4,
+          "youtube_url": "https://www.youtube.com/watch?v=hI6JItSaAb8"
+        },
+        {
+          "section_title": "Zoning Amendments for Small-Lot Housing",
+          "start_sec": 9625,
+          "end_sec": 9775,
+          "vimeo_id": "1245686771",
+          "vimeo_url": "https://vimeo.com/1245686771#t=9625s",
+          "summary": "Council holds a public hearing on amendments to the form-based code, including reduced minimum lot sizes for single-family attached dwellings and relaxed parking requirements. A representative for '15 Minute Fredericksburg' argues that the current 1.75 spaces per unit requirement is excessive and hinders human-scaled infill development.",
+          "significance": "highlight",
+          "importance": 5,
+          "youtube_url": "https://www.youtube.com/watch?v=hI6JItSaAb8"
+        },
+        {
+          "section_title": "Public Testimony on Park Land Sale",
+          "start_sec": 10473,
+          "end_sec": 10623,
+          "vimeo_id": "1245686771",
+          "vimeo_url": "https://vimeo.com/1245686771#t=10473s",
+          "summary": "Resident Wendy Schaefer testifies against the potential sale of a green space connecting Kossi Park and Kenmore Park. She argues that selling public land for private development disrupts community connectivity and urges the city to prioritize vacant parcels instead, requesting advance notice and public meetings for any future changes.",
+          "significance": "lowlight",
+          "importance": 4,
+          "youtube_url": "https://www.youtube.com/watch?v=hI6JItSaAb8"
+        },
+        {
+          "section_title": "Mayfield Neighborhood Anti-Displacement Advocacy",
+          "start_sec": 11347,
+          "end_sec": 11497,
+          "vimeo_id": "1245686771",
+          "vimeo_url": "https://vimeo.com/1245686771#t=11347s",
+          "summary": "Advocates for the historic Mayfield neighborhood urge the council to ensure long-term residents can stay and benefit from new investment. They call for a special meeting on anti-displacement, the repair of homes, and the formal inclusion of the Mayfield civic associations as ongoing implementation partners to review progress.",
+          "significance": "highlight",
+          "importance": 5,
+          "youtube_url": "https://www.youtube.com/watch?v=hI6JItSaAb8"
+        }
+      ],
+      "video_duration_sec": 19367,
+      "video_lobby_only": false
     },
     {
       "format": "html",

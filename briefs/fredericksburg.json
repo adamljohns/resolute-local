@@ -118,5 +118,12 @@
     "how": "Attend the meeting on Tuesday, November 10, 2026, at 5:00 PM in the City Hall Large Conference Room on the Second Floor at 715 Princess Anne Street. You may submit written public comments to the council as indicated in the agenda, ensuring you follow any specific submission deadlines. You can also email council members directly to express your views on the AI policy or business regulations before the session.",
     "source": "auto-llm",
     "model": "qwen3.6-35b-a3b"
+  },
+  "2026-12-08": {
+    "summary": "The City Council will review the Downman House Tour, a historic preservation event, and approve a driveway entrance permit for 1501 Gateway Boulevard. These items involve specific land use decisions and public access considerations rather than broad policy changes. The meeting is held in the City Hall Large Conference Room to facilitate public oversight of these administrative actions.",
+    "why": "Decisions on driveway entrances affect traffic flow, pedestrian safety, and property access for residents near Gateway Boulevard. Historic site tours like the Downman House impact local cultural resources and tourism, which contribute to the community's character and economic vitality. Understanding these specific approvals helps citizens monitor how development and preservation efforts balance with neighborhood livability.",
+    "how": "Residents can attend the session on December 8, 2026, at 4:00 PM in the Council Chambers at 715 Princess Anne Street. Public comment periods are typically available during the meeting, allowing attendees to speak on agenda items. Alternatively, residents may email council members with their views prior to the meeting to ensure their concerns are recorded in the official minutes.",
+    "source": "auto-llm",
+    "model": "qwen3.6-35b-a3b"
   }
 }
