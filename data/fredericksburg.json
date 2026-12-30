@@ -2,8 +2,8 @@
   "city": "Fredericksburg",
   "state": "VA",
   "slug": "fredericksburg",
-  "updated": "2026-12-28T11:12:05Z",
-  "updated_local": "2026-12-28 06:12 EST",
+  "updated": "2026-12-30T02:30:05Z",
+  "updated_local": "2026-12-29 21:30 EST",
   "source": "fredericksburgva.gov/AgendaCenter",
   "agenda_center": "https://www.fredericksburgva.gov/AgendaCenter",
   "council": [
@@ -71,6 +71,123 @@
     ]
   },
   "meetings": [
+    {
+      "format": "pdf",
+      "sections": [
+        {
+          "level": 1,
+          "title": "Public Comment",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Introduction of New Electoral Board Member and Board Reorganization",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Approval of the Agenda",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Approval of Minutes",
+          "subitems": [
+            {
+              "level": 2,
+              "title": "October 6, 2026, minutes",
+              "documents": []
+            },
+            {
+              "level": 2,
+              "title": "November 3rd, 2026, Canvass Minutes",
+              "documents": []
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "title": "General Registrar Report",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Old Business",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "New Business",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Closed Session",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Certification of Closed Session",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Future Meeting Dates",
+          "subitems": []
+        },
+        {
+          "level": 1,
+          "title": "Adjournment",
+          "subitems": []
+        }
+      ],
+      "raw_text": "AGENDA Electoral Board Meeting Tuesday, January 5th, 2027, 5:00 pm Office of Voter Registration and Elections Fredericksburg City Center Public Speakers The Electoral Board provides this opportunity for comments from voters before the start of the meeting. Comments relevant to the registration of voters, the establishment of voting precincts, and polling places, and the conduct of the elections are welcome. To be fair to everyone, please observe the five-minute time limit and yield the floor when the Chair of the Electoral Board indicates that your time has expired. Observers At this point the Board will Open the Meeting. All speakers and those observers who have waived their right to speak are reminded that at this point you are clearly and only observers. You are not invited to interrupt nor attempt to engage Board members in discussion of Board Agenda items or other business. A. Public Comment B. Introduction of New Electoral Board Member and Board Reorganization C. Approval of the Agenda D. Approval of Minutes a. October 6, 2026, minutes b. November 3rd, 2026, Canvass Minutes E. General Registrar Report F. Old Business G. New Business H. Closed Session I. Certification of Closed Session 601 Caroline Street Suite 500 Fredericksburg, VA 22401 Email: vote@vote.fredericksburgva.gov Web: www.fredericksburgVA.gov/Vote Telephone: 540-372-1030 Fax: 540-373-8381 J. Future Meeting Dates K. Adjournment 601 Caroline Street Suite 500 Fredericksburg, VA 22401 Email: vote@vote.fredericksburgva.gov Web: www.fredericksburgVA.gov/Vote Telephone: 540-372-1030 Fax: 540-373-8381",
+      "session_type": "Regular Session",
+      "body": "Electoral Board",
+      "time": "5:00 pm",
+      "lines": [
+        "AGENDA",
+        "Electoral Board Meeting",
+        "Tuesday, January 5th, 2027, 5:00 pm",
+        "Office of Voter Registration and Elections",
+        "Fredericksburg City Center",
+        "Public Speakers",
+        "The Electoral Board provides this opportunity for comments from voters before the start",
+        "of the meeting. Comments relevant to the registration of voters, the establishment of",
+        "voting precincts, and polling places, and the conduct of the elections are welcome. To",
+        "be fair to everyone, please observe the five-minute time limit and yield the floor when",
+        "the Chair of the Electoral Board indicates that your time has expired.",
+        "Observers",
+        "At this point the Board will Open the Meeting. All speakers and those observers who",
+        "have waived their right to speak are reminded that at this point you are clearly and",
+        "only observers. You are not invited to interrupt nor attempt to engage Board members",
+        "in discussion of Board Agenda items or other business.",
+        "A. Public Comment",
+        "B. Introduction of New Electoral Board Member and Board Reorganization",
+        "C. Approval of the Agenda",
+        "D. Approval of Minutes",
+        "a. October 6, 2026, minutes",
+        "b. November 3rd, 2026, Canvass Minutes",
+        "E. General Registrar Report",
+        "F. Old Business",
+        "G. New Business",
+        "H. Closed Session",
+        "I.   Certification of Closed Session",
+        "601 Caroline Street Suite 500 Fredericksburg, VA 22401",
+        "Email: vote@vote.fredericksburgva.gov",
+        "Web: www.fredericksburgVA.gov/Vote",
+        "Telephone: 540-372-1030       Fax: 540-373-8381",
+        "J.   Future Meeting Dates",
+        "K. Adjournment",
+        "601 Caroline Street Suite 500 Fredericksburg, VA 22401",
+        "Email: vote@vote.fredericksburgva.gov",
+        "Web: www.fredericksburgVA.gov/Vote",
+        "Telephone: 540-372-1030       Fax: 540-373-8381"
+      ],
+      "url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Agenda/_01052027-2231?html=true",
+      "date": "2027-01-05",
+      "agenda_id": "2231"
+    },
     {
       "format": "html",
       "session_type": "Regular Session",
@@ -1588,34 +1705,6 @@
       ],
       "video_duration_sec": 19367,
       "video_lobby_only": false
-    },
-    {
-      "format": "pdf",
-      "sections": [],
-      "raw_text": "ELECTORAL BOARD GENERAL REGISTRAR & DIRECTOR OF ELECTIONS G Scott Walker, Chair Eric Marshall, Vice Chair Jessica B. Atkinson Marianna Bedway, Secretary NOTICE OF MEETING The Electoral Board will meet on Thursday November 19th at 10am to conduct a Risk Limiting Audit. The Meeting will only take place if Congressional District 7 is drawn. Meeting will take place in Office of Voter Registration and Elections. 601 Caroline Street Suite 500 Fredericksburg, VA 22401 Email: vote@vote.fredericksburgva.gov Web: www.fredericksburgVA.gov/Vote Telephone: 540-372-1030 Fax: 540-373-8381",
-      "body": "Electoral Board",
-      "lines": [
-        "ELECTORAL BOARD                                                   GENERAL REGISTRAR &",
-        "DIRECTOR OF ELECTIONS",
-        "G Scott Walker, Chair",
-        "Eric Marshall, Vice Chair                                                  Jessica B. Atkinson",
-        "Marianna Bedway, Secretary",
-        "NOTICE OF MEETING",
-        "The Electoral Board will meet on Thursday",
-        "November 19th at 10am to conduct a Risk",
-        "Limiting Audit.",
-        "The Meeting will only take place if",
-        "Congressional District 7 is drawn.",
-        "Meeting will take place in Office of Voter",
-        "Registration and Elections.",
-        "601 Caroline Street Suite 500 Fredericksburg, VA 22401",
-        "Email: vote@vote.fredericksburgva.gov",
-        "Web: www.fredericksburgVA.gov/Vote",
-        "Telephone: 540-372-1030      Fax: 540-373-8381"
-      ],
-      "url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Agenda/_11192026-2224?html=true",
-      "date": "2026-11-19",
-      "agenda_id": "2224"
     },
     {
       "format": "html",
