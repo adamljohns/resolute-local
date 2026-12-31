@@ -1707,6 +1707,285 @@
       "video_lobby_only": false
     },
     {
+      "date": "2026-11-11",
+      "body": "City Council",
+      "session_type": "Regular Session",
+      "url": null,
+      "sections": [],
+      "minutes_available": true,
+      "minutes_url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Minutes/_11102026-2221",
+      "minutes_pages": 639,
+      "council_present": [
+        "Crump",
+        "Devine",
+        "Finn",
+        "Frye",
+        "Holmes",
+        "Mackintosh",
+        "Ph.D",
+        "Rowe"
+      ],
+      "council_absent": [],
+      "resolutions_voted": [
+        {
+          "title": "Resolution 26-49, First Read, Amending the Fiscal Year 2027 Budget for Supplemental Appropriations for the Fredericksburg City Schools (D26- 319)",
+          "motion_by": null,
+          "seconded_by": null,
+          "result": "passed",
+          "ayes_count": 7,
+          "ayes": [
+            "Devine",
+            "Frye",
+            "Mackintosh",
+            "Holmes",
+            "Crump",
+            "Finn",
+            "Rowe"
+          ],
+          "nays_count": 0,
+          "nays": [],
+          "abstain_count": 0,
+          "abstain": []
+        },
+        {
+          "title": "Motion to approve the resolution, and Vice-Mayor Frye seconded the motion",
+          "motion_by": "Mackintosh",
+          "seconded_by": null,
+          "result": "passed",
+          "ayes_count": 7,
+          "ayes": [
+            "Devine",
+            "Frye",
+            "Mackintosh",
+            "Holmes",
+            "Crump",
+            "Finn",
+            "Rowe"
+          ],
+          "nays_count": 0,
+          "nays": [],
+          "abstain_count": 0,
+          "abstain": []
+        },
+        {
+          "title": "Motion to approve the resolution, and Councilor Mackintosh seconded the motion",
+          "motion_by": "Rowe",
+          "seconded_by": null,
+          "result": "passed",
+          "ayes_count": 7,
+          "ayes": [
+            "Devine",
+            "Frye",
+            "Mackintosh",
+            "Holmes",
+            "Crump",
+            "Finn",
+            "Rowe"
+          ],
+          "nays_count": 0,
+          "nays": [],
+          "abstain_count": 0,
+          "abstain": []
+        },
+        {
+          "title": "Motion to appoint Jennifer Evans to the board, stating she had reviewed the applications and felt Ms",
+          "motion_by": "Finn",
+          "seconded_by": null,
+          "result": "passed",
+          "ayes_count": 7,
+          "ayes": [
+            "Devine",
+            "Frye",
+            "Mackintosh",
+            "Holmes",
+            "Crump",
+            "Finn",
+            "Rowe"
+          ],
+          "nays_count": 0,
+          "nays": [],
+          "abstain_count": 0,
+          "abstain": []
+        },
+        {
+          "title": "Motion to pass the ordinance, and Councilor Holmes seconded the motion",
+          "motion_by": "Rowe",
+          "seconded_by": null,
+          "result": "passed",
+          "ayes_count": 7,
+          "ayes": [
+            "Devine",
+            "Frye",
+            "Mackintosh",
+            "Holmes",
+            "Crump",
+            "Finn",
+            "Rowe"
+          ],
+          "nays_count": 0,
+          "nays": [],
+          "abstain_count": 0,
+          "abstain": []
+        },
+        {
+          "title": "Motion to pass the ordinance, and Councilor Crump seconded the motion",
+          "motion_by": "Rowe",
+          "seconded_by": null,
+          "result": "passed",
+          "ayes_count": 7,
+          "ayes": [
+            "Devine",
+            "Frye",
+            "Mackintosh",
+            "Holmes",
+            "Crump",
+            "Finn",
+            "Rowe"
+          ],
+          "nays_count": 0,
+          "nays": [],
+          "abstain_count": 0,
+          "abstain": []
+        },
+        {
+          "title": "Motion to pass the ordinance, and Councilor Holmes seconded the motion",
+          "motion_by": "Rowe",
+          "seconded_by": null,
+          "result": "passed",
+          "ayes_count": 7,
+          "ayes": [
+            "Devine",
+            "Frye",
+            "Mackintosh",
+            "Holmes",
+            "Crump",
+            "Finn",
+            "Rowe"
+          ],
+          "nays_count": 0,
+          "nays": [],
+          "abstain_count": 0,
+          "abstain": []
+        },
+        {
+          "title": "(motion)",
+          "motion_by": null,
+          "seconded_by": null,
+          "result": "passed",
+          "ayes_count": 7,
+          "ayes": [
+            "Devine",
+            "Frye",
+            "Mackintosh",
+            "Holmes",
+            "Crump",
+            "Finn",
+            "Rowe"
+          ],
+          "nays_count": 0,
+          "nays": [],
+          "abstain_count": 0,
+          "abstain": []
+        },
+        {
+          "title": "(motion)",
+          "motion_by": null,
+          "seconded_by": null,
+          "result": "passed",
+          "ayes_count": 6,
+          "ayes": [
+            "Devine",
+            "Frye",
+            "Crump",
+            "Finn",
+            "Holmes",
+            "Mackintosh"
+          ],
+          "nays_count": 0,
+          "nays": [],
+          "abstain_count": 0,
+          "abstain": []
+        },
+        {
+          "title": "(motion)",
+          "motion_by": null,
+          "seconded_by": null,
+          "result": "passed",
+          "ayes_count": 6,
+          "ayes": [
+            "Devine",
+            "Frye",
+            "Crump",
+            "Finn",
+            "Holmes",
+            "Mackintosh"
+          ],
+          "nays_count": 0,
+          "nays": [],
+          "abstain_count": 0,
+          "abstain": []
+        },
+        {
+          "title": "(motion)",
+          "motion_by": null,
+          "seconded_by": null,
+          "result": "passed",
+          "ayes_count": 6,
+          "ayes": [
+            "Devine",
+            "Frye",
+            "Crump",
+            "Finn",
+            "Holmes",
+            "Mackintosh"
+          ],
+          "nays_count": 0,
+          "nays": [],
+          "abstain_count": 0,
+          "abstain": []
+        },
+        {
+          "title": "(motion)",
+          "motion_by": null,
+          "seconded_by": null,
+          "result": "passed",
+          "ayes_count": 6,
+          "ayes": [
+            "Devine",
+            "Frye",
+            "Crump",
+            "Finn",
+            "Holmes",
+            "Mackintosh"
+          ],
+          "nays_count": 0,
+          "nays": [],
+          "abstain_count": 0,
+          "abstain": []
+        },
+        {
+          "title": "Motion to approve the council priorities implementation plan and Councilor Finn seconded the motion",
+          "motion_by": "Frye",
+          "seconded_by": null,
+          "result": "passed",
+          "ayes_count": 6,
+          "ayes": [
+            "Devine",
+            "Frye",
+            "Crump",
+            "Finn",
+            "Holmes",
+            "Mackintosh"
+          ],
+          "nays_count": 0,
+          "nays": [],
+          "abstain_count": 0,
+          "abstain": []
+        }
+      ],
+      "historical_injection": true
+    },
+    {
       "format": "html",
       "time": "5:00pm",
       "session_type": "Work Session",
@@ -1809,7 +2088,21 @@
       ],
       "url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Agenda/_11102026-2220?html=true",
       "date": "2026-11-10",
-      "agenda_id": "2220"
+      "agenda_id": "2220",
+      "minutes_available": true,
+      "minutes_url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Minutes/_11102026-2220",
+      "minutes_pages": 35,
+      "council_present": [
+        "Crump",
+        "Devine",
+        "Finn",
+        "Frye",
+        "Holmes",
+        "Ph.D",
+        "Rowe"
+      ],
+      "council_absent": [],
+      "resolutions_voted": []
     },
     {
       "date": "2026-09-22",
@@ -3972,6 +4265,80 @@
       "video_lobby_only": false
     },
     {
+      "date": "2026-05-26",
+      "body": "City Council",
+      "session_type": "Work Session",
+      "url": null,
+      "sections": [],
+      "minutes_available": true,
+      "minutes_url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Minutes/_05262026-2166",
+      "minutes_pages": 10,
+      "council_present": [
+        "Crump",
+        "Devine",
+        "Finn",
+        "Frye",
+        "Holmes",
+        "Mackintosh",
+        "Rowe"
+      ],
+      "council_absent": [],
+      "resolutions_voted": [],
+      "historical_injection": true,
+      "youtube_url": "https://www.youtube.com/watch?v=E6zNQPqWUpM",
+      "short_url": "https://www.youtube.com/watch?v=eWkYi_6oCAA",
+      "vimeo_id": "1191743329",
+      "vimeo_event_url": "https://vimeo.com/event/898581",
+      "video_clips": [
+        {
+          "section_title": "EDA Candidate Interviews: Economic Vision",
+          "start_sec": 1370,
+          "end_sec": 1520,
+          "vimeo_id": "1191743329",
+          "vimeo_url": "https://vimeo.com/1191743329#t=1370s",
+          "summary": "Candidates for the Economic Development Authority discuss revitalization strategies, with one member suggesting bold concepts like Top Golf to drive tourism and economic growth.",
+          "significance": "neutral",
+          "importance": 3,
+          "youtube_url": "https://www.youtube.com/watch?v=E6zNQPqWUpM"
+        },
+        {
+          "section_title": "Trail Safety & Crime Response",
+          "start_sec": 3560,
+          "end_sec": 3710,
+          "vimeo_id": "1191743329",
+          "vimeo_url": "https://vimeo.com/1191743329#t=3560s",
+          "summary": "Police Chief details recent assaults on local trails and outlines a new strategy involving 135 hours of dedicated patrols and increased bike officer presence to address public safety concerns.",
+          "significance": "lowlight",
+          "importance": 5,
+          "youtube_url": "https://www.youtube.com/watch?v=E6zNQPqWUpM"
+        },
+        {
+          "section_title": "Red Key Development & Tax Incentives",
+          "start_sec": 5030,
+          "end_sec": 5180,
+          "vimeo_id": "1191743329",
+          "vimeo_url": "https://vimeo.com/1191743329#t=5030s",
+          "summary": "Council members scrutinize the financial structure of the Red Key affordable housing deal, specifically questioning the $2 million in incentives provided to the developer and the enforceability of the 10-year rent cap.",
+          "significance": "highlight",
+          "importance": 5,
+          "youtube_url": "https://www.youtube.com/watch?v=E6zNQPqWUpM"
+        },
+        {
+          "section_title": "Historic Tax Credit Revenue Analysis",
+          "start_sec": 5650,
+          "end_sec": 5800,
+          "vimeo_id": "1191743329",
+          "vimeo_url": "https://vimeo.com/1191743329#t=5650s",
+          "summary": "A critical exchange regarding the financial impact of historic tax credits, where officials clarify that the previous owner paid negligible taxes due to nonprofit status, challenging the narrative of lost revenue.",
+          "significance": "neutral",
+          "importance": 4,
+          "youtube_url": "https://www.youtube.com/watch?v=E6zNQPqWUpM"
+        }
+      ],
+      "video_duration_sec": 6118,
+      "video_lobby_only": false
+    },
+    {
       "date": "2026-05-12",
       "body": "City Council",
       "session_type": "Regular Session",
@@ -4012,6 +4379,80 @@
           "abstain": []
         }
       ],
+      "historical_injection": true,
+      "youtube_url": "https://www.youtube.com/watch?v=9Dzz5L_xh1I",
+      "short_url": "https://www.youtube.com/watch?v=AvuNUuuuJB0",
+      "vimeo_id": "1191716331",
+      "vimeo_event_url": "https://vimeo.com/event/898581",
+      "video_clips": [
+        {
+          "section_title": "FY27 Real Estate Tax Rate Approval",
+          "start_sec": 4627,
+          "end_sec": 4659,
+          "vimeo_id": "1191716331",
+          "vimeo_url": "https://vimeo.com/1191716331#t=4627s",
+          "summary": "Council votes 7-0 to finalize the FY27 real estate tax rate at $0.84 per $100 of assessed value, setting the baseline for resident property taxes.",
+          "significance": "highlight",
+          "importance": 5,
+          "youtube_url": "https://www.youtube.com/watch?v=9Dzz5L_xh1I"
+        },
+        {
+          "section_title": "FY27 Budget and Water/Sewer Rate Adjustments",
+          "start_sec": 5751,
+          "end_sec": 5847,
+          "vimeo_id": "1191716331",
+          "vimeo_url": "https://vimeo.com/1191716331#t=5751s",
+          "summary": "Council approves the FY27 budget with a 6-1 vote. The dissenting vote highlights ongoing tension regarding the equity of water/sewer rate increases and the city's financial reliance on data center revenue.",
+          "significance": "lowlight",
+          "importance": 5,
+          "youtube_url": "https://www.youtube.com/watch?v=9Dzz5L_xh1I"
+        },
+        {
+          "section_title": "Children's Services Act Funding Amendment",
+          "start_sec": 6039,
+          "end_sec": 6130,
+          "vimeo_id": "1191716331",
+          "vimeo_url": "https://vimeo.com/1191716331#t=6039s",
+          "summary": "Council unanimously approves an amendment to fund the Children's Services Act, addressing state-mandated requirements for vulnerable youth services.",
+          "significance": "highlight",
+          "importance": 4,
+          "youtube_url": "https://www.youtube.com/watch?v=9Dzz5L_xh1I"
+        },
+        {
+          "section_title": "VRE Motor Fuels Tax Authorization",
+          "start_sec": 6142,
+          "end_sec": 6220,
+          "vimeo_id": "1191716331",
+          "vimeo_url": "https://vimeo.com/1191716331#t=6142s",
+          "summary": "Council votes 7-0 to authorize the use of gasoline tax revenue for the Virginia Railway Express (VRE), supporting regional transit funding.",
+          "significance": "highlight",
+          "importance": 3,
+          "youtube_url": "https://www.youtube.com/watch?v=9Dzz5L_xh1I"
+        }
+      ],
+      "video_duration_sec": 6295,
+      "video_lobby_only": false
+    },
+    {
+      "date": "2026-05-12",
+      "body": "City Council",
+      "session_type": "Work Session",
+      "url": null,
+      "sections": [],
+      "minutes_available": true,
+      "minutes_url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Minutes/_05122026-2161",
+      "minutes_pages": 7,
+      "council_present": [
+        "Crump",
+        "Devine",
+        "Finn",
+        "Frye",
+        "Holmes",
+        "Mackintosh",
+        "Rowe"
+      ],
+      "council_absent": [],
+      "resolutions_voted": [],
       "historical_injection": true,
       "youtube_url": "https://www.youtube.com/watch?v=9Dzz5L_xh1I",
       "short_url": "https://www.youtube.com/watch?v=AvuNUuuuJB0",
@@ -4251,6 +4692,49 @@
       "historical_injection": true
     },
     {
+      "date": "2026-04-28",
+      "body": "City Council",
+      "session_type": "Work Session",
+      "url": null,
+      "sections": [],
+      "minutes_available": true,
+      "minutes_url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Minutes/_04282026-2158",
+      "minutes_pages": 12,
+      "council_present": [
+        "Crump",
+        "Devine",
+        "Finn",
+        "Frye",
+        "Holmes",
+        "Mackintosh",
+        "Rowe"
+      ],
+      "council_absent": [],
+      "resolutions_voted": [
+        {
+          "title": "Motion to convene into closed session under Code of Virginia Code \u00a7 2",
+          "motion_by": "Finn",
+          "seconded_by": "Holmes",
+          "result": "passed",
+          "ayes_count": 7,
+          "ayes": [
+            "Devine",
+            "Frye",
+            "Crump",
+            "Finn",
+            "Holmes",
+            "Mackintosh",
+            "Rowe"
+          ],
+          "nays_count": 0,
+          "nays": [],
+          "abstain_count": 0,
+          "abstain": []
+        }
+      ],
+      "historical_injection": true
+    },
+    {
       "date": "2026-04-21",
       "body": "City Council",
       "session_type": "Public Hearing",
@@ -4291,6 +4775,28 @@
           "abstain": []
         }
       ],
+      "historical_injection": true
+    },
+    {
+      "date": "2026-04-21",
+      "body": "City Council",
+      "session_type": "Work Session",
+      "url": null,
+      "sections": [],
+      "minutes_available": true,
+      "minutes_url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Minutes/_04212026-2155",
+      "minutes_pages": 18,
+      "council_present": [
+        "Crump",
+        "Devine",
+        "Finn",
+        "Frye",
+        "Holmes",
+        "Mackintosh",
+        "Rowe"
+      ],
+      "council_absent": [],
+      "resolutions_voted": [],
       "historical_injection": true
     },
     {
@@ -4614,6 +5120,50 @@
           "abstain": []
         }
       ],
+      "historical_injection": true
+    },
+    {
+      "date": "2026-04-14",
+      "body": "City Council",
+      "session_type": "Council Meeting",
+      "url": null,
+      "sections": [],
+      "minutes_available": true,
+      "minutes_url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Minutes/_04142026-2152",
+      "minutes_pages": 86,
+      "council_present": [
+        "Crump",
+        "Devine",
+        "Finn",
+        "Frye",
+        "Holmes",
+        "Mackintosh",
+        "Rowe"
+      ],
+      "council_absent": [],
+      "resolutions_voted": [],
+      "historical_injection": true
+    },
+    {
+      "date": "2026-03-31",
+      "body": "City Council",
+      "session_type": "Council Meeting",
+      "url": null,
+      "sections": [],
+      "minutes_available": true,
+      "minutes_url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Minutes/_03312026-2142",
+      "minutes_pages": 170,
+      "council_present": [
+        "Crump",
+        "Devine",
+        "Finn",
+        "Frye",
+        "Holmes",
+        "Mackintosh",
+        "Rowe"
+      ],
+      "council_absent": [],
+      "resolutions_voted": [],
       "historical_injection": true
     },
     {
@@ -4964,6 +5514,28 @@
           "abstain": []
         }
       ],
+      "historical_injection": true
+    },
+    {
+      "date": "2026-03-10",
+      "body": "City Council",
+      "session_type": "Work Session",
+      "url": null,
+      "sections": [],
+      "minutes_available": true,
+      "minutes_url": "https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Minutes/_03102026-2131",
+      "minutes_pages": 45,
+      "council_present": [
+        "Crump",
+        "Devine",
+        "Finn",
+        "Frye",
+        "Holmes",
+        "Ph.D",
+        "Rowe"
+      ],
+      "council_absent": [],
+      "resolutions_voted": [],
       "historical_injection": true
     },
     {
